@@ -1,0 +1,9 @@
+System Requirement ID,System Requirement
+SYS-01,"The system shall maintain database records for vehicles, customers, users, reservations, rental agreements, vehicle handovers, returns, payments, maintenance activities, and business expenses."
+SYS-02,"The VehicleRent application shall establish a database connection for storing, retrieving, and updating business information."
+SYS-03,"The system shall preserve links between customers, vehicles, reservations, rental agreements, payments, returns, and maintenance records."
+SYS-04,"The system shall support access through modern web browsers on desktop computers, laptops, tablets, and smartphones."
+SYS-05,The system shall apply validation rules to required data fields and prevent invalid or incomplete records from being saved where those fields are mandatory.
+SYS-06,"The system shall retain booking, rental, payment, return, and expense records for later retrieval and reporting, subject to the business retention policy."
+SYS-07,The system shall support database backup and recovery procedures appropriate to the deployment environment.
+SYS-08,"The system shall record vehicle status changes resulting from booking confirmation, rental start, vehicle return, and maintenance activities."

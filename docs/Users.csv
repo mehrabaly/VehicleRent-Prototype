@@ -1,0 +1,7 @@
+User Requirement ID,User Requirement
+UR-01,"Vehicle rental business owners shall be able to manage vehicle information, rental rates, customer records, bookings, returns, payments, expenses, and maintenance information according to their permissions."
+UR-02,"Rental staff shall be able to search for vehicles, check availability, register customers, create reservations, prepare rental agreements, and record vehicle handovers and returns."
+UR-03,Customers shall be able to submit the information required for a rental request and receive booking confirmation and relevant payment details.
+UR-04,"Authorized users shall be able to record payments, view outstanding balances, and provide receipts for recorded payments."
+UR-05,"Vehicle rental business owners shall be able to review monthly and annual reports and graphs showing rental revenue, expenses, and overall profit or loss."
+UR-06,Authorized users shall be able to review maintenance status and service history so that vehicles under repair are not assigned for rental.

@@ -1,0 +1,6 @@
+﻿ID,Business Requirement,Priority
+BR-01,"The system shall provide a centralized platform for managing vehicle records, customer information, reservations, rental agreements, returns, payments, and maintenance information.",High
+BR-02,"The system shall assist rental business owners in evaluating business performance through rental revenue, operating expenses, maintenance costs, and profit/loss information.",High
+BR-03,The system shall reduce avoidable financial losses by improving booking availability checks and maintaining complete rental and payment records.,High
+BR-04,"The system shall improve the time efficiency of rental staff by simplifying vehicle searches, booking registration, return processing, and fee calculation.",High
+BR-05,The system shall provide customers with clear reservation and payment information to support a consistent rental service experience.,Medium

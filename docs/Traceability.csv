@@ -1,0 +1,205 @@
+﻿Requirement ID,Requirement,Module,User role,Relevant screen,Database requirement,Implementation status,Story ID,Acceptance criteria
+FR-001,The system shall require users to authenticate using valid login credentials before accessing restricted functions.,User Authentication and Access Control,user,Sign in,"profiles, auth.users",Implemented locally • live checks pending,UA-01,"1. Display username and password fields.
+2. Verify submitted credentials.
+3. Grant access only when credentials are valid.
+4. Display a clear error when authentication fails."
+FR-002,The system shall support role-based access for the business owner and rental employees.,User Authentication and Access Control,business owner,Staff accounts,"profiles, auth.users",Implemented locally • live checks pending,UA-02,"1. Store a role for each user account.
+2. Apply permissions according to the assigned role.
+3. Prevent users from opening restricted functions.
+4. Allow the owner or authorized administrator to review roles."
+FR-003,"The system shall allow an authorized owner or administrator to create, update, and deactivate employee accounts.",User Authentication and Access Control,business owner,Staff accounts,"profiles, auth.users","Role controls tested locally, invitation delivery pending",UA-03,"1. Provide fields for required user details.
+2. Validate required information before saving.
+3. Save changes to the user record.
+4. Prevent a deactivated account from signing in."
+FR-004,The system shall allow an authenticated user to log out and terminate the active session.,User Authentication and Access Control,user,Staff accounts,"profiles, auth.users",Implemented locally • live checks pending,UA-04,"1. Provide a logout option.
+2. End the active session after logout.
+3. Redirect the user to the login page.
+4. Require authentication before restricted pages can be opened again."
+FR-005,The system shall allow authorized users to add vehicle records containing the information required to identify and manage each rental vehicle.,Vehicle and Fleet Management,business owner,Add vehicle,"vehicles, bookings, maintenance",Implemented locally • live checks pending,VF-01,"1. Capture vehicle registration or fleet ID, make, model, vehicle type, and relevant details.
+2. Validate mandatory fields.
+3. Prevent duplicate vehicle identifiers.
+4. Save the record and display confirmation."
+FR-006,"The system shall allow authorized users to edit, search, filter, and view vehicle information.",Vehicle and Fleet Management,staff member,Vehicles,"vehicles, bookings, maintenance",Implemented locally • live checks pending,VF-02,"1. Display saved vehicle records.
+2. Search by registration, fleet ID, make, or model.
+3. Filter by vehicle type or status.
+4. Display the selected vehicle’s current details."
+FR-007,The system shall allow authorized users to define and update rental rates for each vehicle or vehicle category.,Vehicle and Fleet Management,business owner,Add vehicle,"vehicles, bookings, maintenance",Implemented locally • live checks pending,VF-03,"1. Provide rate fields and applicable rate period.
+2. Validate that a rate is a non-negative amount.
+3. Save the current rate.
+4. Use the applicable rate when preparing a rental estimate."
+FR-008,The system shall display the current operational status of each vehicle.,Vehicle and Fleet Management,staff member,"Vehicles, Vehicle details","vehicles, bookings, maintenance",Implemented locally • live checks pending,VF-04,"1. Support statuses such as Available, Reserved, Rented, Under Maintenance, and Unavailable.
+2. Show the status in vehicle search results.
+3. Show relevant booking or maintenance details to authorized users."
+FR-009,The system shall calculate vehicle availability for a requested rental period using existing confirmed bookings and maintenance restrictions.,Vehicle and Fleet Management,customer,Find a vehicle,"vehicles, bookings, maintenance",Implemented locally • live checks pending,VF-05,"1. Accept pickup and return dates or times.
+2. Check the requested period against existing reservations and active rentals.
+3. Exclude vehicles under maintenance or other restrictions.
+4. Display only vehicles available for the complete period."
+FR-010,"The system shall update vehicle status when a booking is confirmed, a rental starts, a vehicle is returned, or maintenance is registered or completed.",Vehicle and Fleet Management,staff member,Vehicle details,"vehicles, bookings, maintenance",Implemented locally • live checks pending,VF-06,"1. Apply the appropriate status after each relevant event.
+2. Prevent a maintenance-restricted vehicle from being offered as available.
+3. Restore availability only when no booking or maintenance restriction applies.
+4. Save the status change in the database."
+FR-011,The system shall allow authorized users to register customer information required for vehicle rental.,Customer Management,staff member,Create account,"customers, bookings",Implemented locally • live checks pending,CM-01,"1. Capture customer name and contact information.
+2. Allow required identity or driving-licence details to be recorded according to business policy.
+3. Validate mandatory fields.
+4. Save the customer profile."
+FR-012,"The system shall allow authorized users to search, view, and update customer records.",Customer Management,staff member,Customers,"customers, bookings",Implemented locally • live checks pending,CM-02,"1. Search by customer name, phone number, or customer ID.
+2. Display matching records.
+3. Allow permitted fields to be updated.
+4. Save validated changes."
+FR-013,The system shall associate each reservation and rental agreement with a customer record.,Customer Management,staff member,Customer history,"customers, bookings",Implemented locally • live checks pending,CM-03,"1. Require a customer to be selected or registered before a booking is confirmed.
+2. Display the associated customer on the booking record.
+3. Retain the relationship when the rental is completed."
+FR-014,The system shall maintain a customer rental history for authorized users.,Customer Management,staff member,Customer history,"customers, bookings",Implemented locally • live checks pending,CM-04,"1. Display previous bookings and completed rentals for the selected customer.
+2. Show vehicle, rental period, booking status, and relevant payment summary.
+3. Restrict access to users with the required permission."
+FR-015,The system shall allow authorized users or customers through the booking interface to submit a vehicle reservation request.,Reservation and Booking Management,customer,"Find a vehicle, Request a vehicle","bookings, vehicles, customers",Implemented locally • live checks pending,RB-01,"1. Select a vehicle or vehicle category.
+2. Enter pickup and return dates or times.
+3. Provide or select customer details.
+4. Validate required booking information before submission."
+FR-016,The system shall check the selected vehicle’s availability for the complete requested rental period before confirming a reservation.,Reservation and Booking Management,staff member,New booking,"bookings, vehicles, customers",Implemented locally • live checks pending,RB-02,"1. Compare the requested period with existing confirmed bookings and active rentals.
+2. Check maintenance and unavailable status.
+3. Reject a conflicting request.
+4. Display the reason when the vehicle cannot be reserved."
+FR-017,The system shall prevent two confirmed reservations from assigning the same vehicle for overlapping rental periods.,Reservation and Booking Management,business owner,New booking,"bookings, vehicles, customers",Implemented locally • live checks pending,RB-03,"1. Validate availability again at confirmation time.
+2. Prevent confirmation if another booking has reserved any overlapping period.
+3. Save the confirmed assignment only after validation succeeds."
+FR-018,The system shall calculate an estimated rental fee using the selected vehicle’s rental rate and requested rental duration.,Reservation and Booking Management,customer,"Request a vehicle, New booking","bookings, vehicles, customers",Implemented locally • live checks pending,RB-04,"1. Read the applicable rental rate.
+2. Calculate the rental duration using the configured billing rule.
+3. Display the estimated charge before confirmation.
+4. Show any separately configured fees or deposits."
+FR-019,"The system shall allow authorized users to confirm, modify, search, or cancel reservations according to their permissions.",Reservation and Booking Management,staff member,"Bookings, Booking request","bookings, vehicles, customers",Implemented locally • live checks pending,RB-05,"1. Assign a unique booking reference.
+2. Record the current booking status.
+3. Validate availability when the vehicle or dates are changed.
+4. Save cancellation or modification details."
+FR-020,"The system shall maintain reservation information, including the vehicle, customer, rental period, estimated charges, and booking status.",Reservation and Booking Management,staff member,"My bookings, Bookings","bookings, vehicles, customers",Implemented locally • live checks pending,RB-06,"1. Store all required booking fields.
+2. Retrieve the booking by its reference number.
+3. Display the correct booking details to authorized users."
+FR-021,The system shall provide booking confirmation details after a reservation is successfully confirmed.,Reservation and Booking Management,customer,"My booking, Booking request","bookings, vehicles, customers",Implemented locally • live checks pending,RB-07,"1. Display the booking reference and rental details.
+2. Include pickup and return information.
+3. Provide the estimated or agreed payment details.
+4. Make confirmation information available to the customer and authorized staff."
+FR-022,The system shall allow authorized users to create a rental agreement from a confirmed reservation.,"Rental Agreements, Handover and Returns",staff member,Rental agreement,"agreements, bookings",Implemented locally • live checks pending,RR-01,"1. Link the agreement to the relevant booking, vehicle, and customer.
+2. Include agreed rental dates, rate, and payment terms.
+3. Assign a unique agreement reference.
+4. Save the agreement record."
+FR-023,The system shall allow staff to record vehicle handover information when a rental begins.,"Rental Agreements, Handover and Returns",staff member,Hand over vehicle,"agreements, bookings",Implemented locally • live checks pending,RR-02,"1. Record handover date and time.
+2. Record odometer or mileage and fuel level when applicable.
+3. Record visible vehicle condition or damage notes.
+4. Link the handover record to the rental agreement."
+FR-024,The system shall display the expected vehicle return date and time for an active rental.,"Rental Agreements, Handover and Returns",staff member,Dashboard,"agreements, bookings",Implemented locally • live checks pending,RR-03,"1. Retrieve the agreed return date and time.
+2. Show the information in the active-rental record.
+3. Identify rentals whose expected return time has passed."
+FR-025,The system shall allow staff to record the completion of a vehicle return.,"Rental Agreements, Handover and Returns",staff member,Return vehicle,"agreements, bookings",Implemented locally • live checks pending,RR-04,"1. Record actual return date and time.
+2. Record return mileage, fuel level, and vehicle condition when applicable.
+3. Record damage or other return observations.
+4. Save the completed return information."
+FR-026,"The system shall calculate or record additional charges identified during vehicle return, including approved late-return or damage charges.","Rental Agreements, Handover and Returns",staff member,Return vehicle,"agreements, bookings",Implemented locally • live checks pending,RR-05,"1. Display the agreed rental period and actual return time.
+2. Allow authorized users to enter approved additional charges.
+3. Include the charges in the final rental account.
+4. Retain a reason or note for each additional charge."
+FR-027,The system shall update the rental and vehicle status after a return is completed.,"Rental Agreements, Handover and Returns",staff member,Return vehicle,"agreements, bookings",Implemented locally • live checks pending,RR-06,"1. Mark the rental as Returned or Completed.
+2. Set the vehicle to Available only when no maintenance restriction applies.
+3. Otherwise set the vehicle to Under Maintenance or Unavailable.
+4. Save the status changes."
+FR-028,The system shall allow authorized users to record rental payments and deposits against a booking or rental agreement.,Payment and Expense Management,staff member,Record a payment,"payments, expenses, ledger",Implemented locally • live checks pending,PE-01,"1. Select the linked booking or rental.
+2. Enter amount, payment date, method, and reference when available.
+3. Validate the amount and required fields.
+4. Save the payment record."
+FR-029,"The system shall calculate the total rental charge, amount paid, and outstanding balance for each rental.",Payment and Expense Management,staff member,"My booking, Record a payment","payments, expenses, ledger",Implemented locally • live checks pending,PE-02,"1. Use the agreed rental charges and approved additional charges.
+2. Sum recorded payments.
+3. Display the outstanding amount.
+4. Update the balance after a new payment is recorded."
+FR-030,The system shall support communication with a configured external payment processing system for electronic payments.,Payment and Expense Management,customer,Online payment,"payments, expenses, ledger",Simulator only • provider required,PE-03,"1. Send the required payment request through the configured provider interface.
+2. Receive a transaction result or reference.
+3. Record successful and failed results appropriately.
+4. Do not mark a payment as successful without a confirmed provider response."
+FR-031,The system shall generate or display a payment receipt for a recorded payment.,Payment and Expense Management,customer,Payment receipt,"payments, expenses, ledger",Implemented locally • live checks pending,PE-04,"1. Include receipt number, date, customer, rental reference, amount, and method.
+2. Show the updated paid and outstanding amount.
+3. Allow an authorized user to print or provide the receipt."
+FR-032,"The system shall allow authorized users to record business expenses, including vehicle servicing, repairs, and other operating costs.",Payment and Expense Management,staff member,Expenses,"payments, expenses, ledger",Implemented locally • live checks pending,PE-05,"1. Enter expense description, category, amount, and date.
+2. Link an expense to a vehicle or maintenance record when applicable.
+3. Validate and save the expense.
+4. Make the expense available for financial reports."
+FR-033,The system shall maintain payment and expense histories for review by authorized users.,Payment and Expense Management,staff member,Expenses,"payments, expenses, ledger",Implemented locally • live checks pending,PE-06,"1. Display saved payment and expense records.
+2. Allow search or filtering by date, reference, vehicle, or category where relevant.
+3. Display the correct record details."
+FR-034,The system shall include recorded rental income and business expenses in the relevant financial summaries.,Payment and Expense Management,business owner,Revenue and profit,"payments, expenses, ledger",Implemented locally • live checks pending,PE-07,"1. Use completed and recorded transaction data.
+2. Include approved maintenance and operating expenses.
+3. Display totals for the selected reporting period.
+4. Apply the defined profit/loss calculation consistently."
+FR-035,The system shall allow authorized users to create maintenance and repair records for rental vehicles.,Vehicle Maintenance Management,staff member,Add maintenance,"maintenance, expenses",Implemented locally • live checks pending,VM-01,"1. Select the relevant vehicle.
+2. Enter maintenance type, description, service provider, and date.
+3. Record estimated or actual cost when known.
+4. Save the maintenance record."
+FR-036,The system shall allow authorized users to mark a vehicle as unavailable when maintenance or repair is required.,Vehicle Maintenance Management,staff member,Add maintenance,"maintenance, expenses",Implemented locally • live checks pending,VM-02,"1. Record the maintenance restriction and expected service period where available.
+2. Change vehicle status to Under Maintenance or Unavailable.
+3. Exclude the vehicle from availability results during the restriction."
+FR-037,The system shall allow authorized users to update maintenance status when servicing or repair is completed.,Vehicle Maintenance Management,staff member,Add maintenance,"maintenance, expenses",Implemented locally • live checks pending,VM-03,"1. Record completion date and service details.
+2. Update the maintenance record.
+3. Return the vehicle to Available only if no other booking or restriction applies."
+FR-038,The system shall maintain a maintenance history for each vehicle.,Vehicle Maintenance Management,staff member,Vehicle details,"maintenance, expenses",Implemented locally • live checks pending,VM-04,"1. Display previous maintenance and repair records.
+2. Include service date, description, provider, and cost when recorded.
+3. Allow authorized users to retrieve the history by vehicle."
+FR-039,The system shall notify or visibly alert authorized users about scheduled or overdue maintenance.,Vehicle Maintenance Management,staff member,"Dashboard, Maintenance","maintenance, expenses",Implemented locally • live checks pending,VM-05,"1. Display maintenance due information based on saved schedules.
+2. Identify overdue service records.
+3. Show the related vehicle and maintenance details."
+FR-040,The system shall provide a dashboard summarizing important rental business information.,Dashboard and Business Reports,business owner,Dashboard,"ledger, payments, expenses",Implemented locally • live checks pending,DR-01,"1. Display vehicle availability and status totals.
+2. Display current bookings and active rentals.
+3. Display upcoming and overdue returns.
+4. Display pending maintenance and relevant financial summaries."
+FR-041,The system shall generate monthly and yearly rental revenue reports.,Dashboard and Business Reports,business owner,Revenue and profit,"ledger, payments, expenses",Implemented locally • live checks pending,DR-02,"1. Allow selection of a month or year.
+2. Calculate rental revenue from recorded rental transactions.
+3. Display the correct reporting period.
+4. Present results in a readable table or graph."
+FR-042,The system shall generate monthly and yearly expense and profit/loss summaries.,Dashboard and Business Reports,business owner,Revenue and profit,"ledger, payments, expenses",Implemented locally • live checks pending,DR-03,"1. Calculate recorded business expenses for the selected period.
+2. Calculate profit or loss using the defined financial formula.
+3. Display the results through graphs or summaries.
+4. Use the same source records as the transaction modules."
+FR-043,"The system shall allow authorized users to review booking, rental, vehicle, payment, and maintenance reports.",Dashboard and Business Reports,business owner,Lists of records,"ledger, payments, expenses",Implemented locally • live checks pending,DR-04,"1. Provide appropriate report categories.
+2. Allow selection of a relevant reporting period or filter.
+3. Display records that match the selected criteria."
+FR-044,The system shall allow authorized users to print or export supported reports and rental documents.,Dashboard and Business Reports,business owner,"Rental agreement, Lists of records","ledger, payments, expenses",Implemented locally • live checks pending,DR-05,"1. Provide a print or export option for supported outputs.
+2. Preserve the displayed report values.
+3. Ensure document labels and totals are readable."
+FR-045,The system shall keep dashboard and report information consistent with saved business records.,Dashboard and Business Reports,business owner,Dashboard,"ledger, payments, expenses",Implemented locally • live checks pending,DR-06,"1. Read current saved vehicle, booking, payment, and expense data.
+2. Recalculate totals when source records are updated.
+3. Display the selected time period and data context clearly."
+NFR-01,The system shall work on major modern web browsers.,Non-Functional Requirements,All roles,All screens,Cross-cutting,Chromium only,NFR-01,"1. Main pages load on each supported browser.
+2. Forms, menus, and tables display correctly."
+NFR-02,"The system shall retrieve and display requested vehicle, booking, customer, and payment details within three seconds under normal operating conditions.",Non-Functional Requirements,All roles,All screens,Cross-cutting,Hosted benchmark pending,NFR-02,"1. Common searches complete within 3 seconds in the agreed test environment.
+2. No unnecessary page delay occurs during routine operations."
+NFR-03,The system shall require valid login credentials before restricted information or functions can be accessed.,Non-Functional Requirements,All roles,All screens,Cross-cutting,Auth fixture only,NFR-03,"1. Invalid credentials are rejected.
+2. Restricted pages cannot be opened without authentication."
+NFR-04,The system shall prevent users from performing actions outside their assigned role or permissions.,Non-Functional Requirements,All roles,All screens,Cross-cutting,Local SQL checks,NFR-04,"1. User permissions are checked for restricted actions.
+2. Unauthorized access attempts are denied."
+NFR-05,The system shall protect confidential customer and business information from unauthorized access.,Non-Functional Requirements,All roles,All screens,Cross-cutting,HTTPS and live review pending,NFR-05,"1. Restricted information is visible only to permitted roles.
+2. Communication with the hosted application uses an appropriate secure channel."
+NFR-06,The system shall provide a clear and accessible interface suitable for rental owners and employees with basic computer knowledge.,Non-Functional Requirements,All roles,All screens,Cross-cutting,User trials pending,NFR-06,"1. Menus and labels are understandable.
+2. Common tasks can be completed without unnecessary navigation.
+3. Validation messages explain how to correct an input."
+NFR-07,"The system shall maintain consistent vehicle availability, booking details, payment records, and linked rental information.",Non-Functional Requirements,All roles,All screens,Cross-cutting,Local transaction checks,NFR-07,"1. Overlapping confirmed bookings are rejected.
+2. Required relationships are preserved.
+3. Invalid mandatory values are not saved."
+NFR-08,"The system shall remain accessible during the rental business’s regular operating hours, excluding scheduled maintenance periods.",Non-Functional Requirements,All roles,All screens,Cross-cutting,Hosting pending,NFR-08,"1. The hosted application is monitored during agreed operating hours.
+2. Planned maintenance is scheduled and communicated."
+NFR-09,"The system shall preserve successfully completed booking, rental, return, and payment records during normal operation.",Non-Functional Requirements,All roles,All screens,Cross-cutting,Local save tests,NFR-09,"1. Saved records remain retrievable.
+2. A successful save is confirmed to the user.
+3. Failed operations do not create misleading success messages."
+NFR-10,The system shall support regular database backups so that important business information can be restored when required.,Non-Functional Requirements,All roles,All screens,Cross-cutting,Restore drill pending,NFR-10,"1. Backups can be created at the configured interval.
+2. Backup files can be accessed by authorized technical staff.
+3. Restoration is tested according to the maintenance plan."
+NFR-11,"The system interface shall adapt to supported desktop, tablet, and smartphone screen sizes.",Non-Functional Requirements,All roles,All screens,Cross-cutting,360–1360 px Chromium,NFR-11,"1. Page content adjusts to the screen width.
+2. Text and buttons remain readable and usable.
+3. Tables remain accessible through responsive layout or scrolling."
+NFR-12,The system shall be organized so that technical staff can identify and correct software and database errors.,Non-Functional Requirements,All roles,All screens,Cross-cutting,Code and tests supplied,NFR-12,"1. Application modules have a clear structure.
+2. Errors can be reviewed through appropriate logs or messages.
+3. Changes can be tested without disrupting unrelated functions."
+NFR-13,Monthly and yearly reports shall use recorded rental income and business expense data and display correct totals for the selected period.,Non-Functional Requirements,All roles,All screens,Cross-cutting,"Local ledger tested, period reconciliation pending",NFR-13,"1. Report totals match the underlying transaction records.
+2. The selected date range is visible.
+3. Profit/loss calculations apply the documented business rule."
+NFR-14,The system shall display understandable error messages when an operation fails or required information is invalid.,Non-Functional Requirements,All roles,All screens,Cross-cutting,Partial validation checks,NFR-14,"1. Messages identify the problem in clear language.
+2. Messages do not expose passwords or sensitive technical details.
+3. Users are informed when a save or payment operation is unsuccessful."
+NFR-15,"The system shall retain relevant dates and references for important booking, rental, payment, return, and maintenance activities.",Non-Functional Requirements,All roles,All screens,Cross-cutting,"History table, partial audit",NFR-15,"1. Important records show creation or transaction dates.
+2. Updated records retain the information needed to review their history.
+3. Authorized users can retrieve relevant transaction references."

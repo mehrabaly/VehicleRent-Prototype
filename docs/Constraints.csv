@@ -1,0 +1,9 @@
+Constraint ID,Constraint
+CON-01,VehicleRent shall operate as a web-based application accessed through a compatible web browser.
+CON-02,"A database shall be used to maintain vehicle, customer, booking, rental, return, payment, maintenance, user, and expense records."
+CON-03,Users shall authenticate with valid credentials before accessing restricted system functions.
+CON-04,"Use of an external payment processing service depends on the availability, supported functions, and approval requirements of the selected provider."
+CON-05,Users require a working network connection to access the hosted web application.
+CON-06,The current release shall not require a separate native mobile application or GPS tracking hardware.
+CON-07,"The system shall support access from desktop computers, laptops, tablets, and smartphones through compatible browsers; the exact browser and device versions will be defined during testing."
+CON-08,The initial release is focused on the rental business workflow described in this SRS; additional enterprise integrations and multi-branch functions require separate approval.

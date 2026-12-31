@@ -1,0 +1,598 @@
+﻿Issue ID,Parent,Type,Summary,Description,Acceptance criteria,Priority,Suggested assignee,Depends on,Milestone,Status,Requirement
+E1,,Epic,User Authentication and Access Control,,,High,Faizan Noor,,Identity and data,In Review,
+UA-01,E1,Story,require users to authenticate using valid login credentials before accessing restricted functions.,"As a user, I want to sign in with my username and password, so that only authorized people can open business records. The system shall require users to authenticate using valid login credentials before accessing restricted functions.","1. Display username and password fields.
+2. Verify submitted credentials.
+3. Grant access only when credentials are valid.
+4. Display a clear error when authentication fails.",High,Faizan Noor,,Identity and data,In Review,FR-001
+UA-01.1,UA-01,Sub-task,Design and interface · UA-01,Sign in,1. Display username and password fields.,High,Faizan Noor,,Identity and data,In Review,FR-001
+UA-01.2,UA-01,Sub-task,Data and validation · UA-01,"profiles, auth.users",1. Display username and password fields.,High,Faizan Noor,UA-01.1,Identity and data,In Review,FR-001
+UA-01.3,UA-01,Sub-task,Integration and testing · UA-01,"1. Display username and password fields.
+2. Verify submitted credentials.
+3. Grant access only when credentials are valid.
+4. Display a clear error when authentication fails.",1. Display username and password fields.,High,Faizan Noor,UA-01.2,Identity and data,To Do,FR-001
+UA-01.4,UA-01,Sub-task,Document and demonstrate · UA-01,Sign in,1. Display username and password fields.,High,Faizan Noor,UA-01.3,Identity and data,To Do,FR-001
+UA-02,E1,Story,support role-based access for the business owner and rental employees.,"As a business owner, I want to give the owner and staff different permissions, so that staff cannot open owner functions. The system shall support role-based access for the business owner and rental employees.","1. Store a role for each user account.
+2. Apply permissions according to the assigned role.
+3. Prevent users from opening restricted functions.
+4. Allow the owner or authorized administrator to review roles.",High,Faizan Noor,,Identity and data,In Review,FR-002
+UA-02.1,UA-02,Sub-task,Design and interface · UA-02,Staff accounts,1. Store a role for each user account.,High,Faizan Noor,,Identity and data,In Review,FR-002
+UA-02.2,UA-02,Sub-task,Data and validation · UA-02,"profiles, auth.users",1. Store a role for each user account.,High,Faizan Noor,UA-02.1,Identity and data,In Review,FR-002
+UA-02.3,UA-02,Sub-task,Integration and testing · UA-02,"1. Store a role for each user account.
+2. Apply permissions according to the assigned role.
+3. Prevent users from opening restricted functions.
+4. Allow the owner or authorized administrator to review roles.",1. Store a role for each user account.,High,Faizan Noor,UA-02.2,Identity and data,To Do,FR-002
+UA-02.4,UA-02,Sub-task,Document and demonstrate · UA-02,Staff accounts,1. Store a role for each user account.,High,Faizan Noor,UA-02.3,Identity and data,To Do,FR-002
+UA-03,E1,Story,"allow an authorized owner or administrator to create, update, and deactivate employee accounts.","As a business owner, I want to create, change and deactivate employee accounts, so that only current employees can sign in. The system shall allow an authorized owner or administrator to create, update, and deactivate employee accounts.","1. Provide fields for required user details.
+2. Validate required information before saving.
+3. Save changes to the user record.
+4. Prevent a deactivated account from signing in.",Medium,Faizan Noor,,Identity and data,In Progress,FR-003
+UA-03.1,UA-03,Sub-task,Design and interface · UA-03,Staff accounts,1. Provide fields for required user details.,Medium,Faizan Noor,,Identity and data,In Review,FR-003
+UA-03.2,UA-03,Sub-task,Data and validation · UA-03,"profiles, auth.users",1. Provide fields for required user details.,Medium,Faizan Noor,UA-03.1,Identity and data,In Review,FR-003
+UA-03.3,UA-03,Sub-task,Integration and testing · UA-03,"1. Provide fields for required user details.
+2. Validate required information before saving.
+3. Save changes to the user record.
+4. Prevent a deactivated account from signing in.",1. Provide fields for required user details.,Medium,Faizan Noor,UA-03.2,Identity and data,To Do,FR-003
+UA-03.4,UA-03,Sub-task,Document and demonstrate · UA-03,Staff accounts,1. Provide fields for required user details.,Medium,Faizan Noor,UA-03.3,Identity and data,To Do,FR-003
+UA-04,E1,Story,allow an authenticated user to log out and terminate the active session.,"As a user, I want to sign out, so that nobody else can use my session. The system shall allow an authenticated user to log out and terminate the active session.","1. Provide a logout option.
+2. End the active session after logout.
+3. Redirect the user to the login page.
+4. Require authentication before restricted pages can be opened again.",High,Faizan Noor,,Identity and data,In Review,FR-004
+UA-04.1,UA-04,Sub-task,Design and interface · UA-04,Staff accounts,1. Provide a logout option.,High,Faizan Noor,,Identity and data,In Review,FR-004
+UA-04.2,UA-04,Sub-task,Data and validation · UA-04,"profiles, auth.users",1. Provide a logout option.,High,Faizan Noor,UA-04.1,Identity and data,In Review,FR-004
+UA-04.3,UA-04,Sub-task,Integration and testing · UA-04,"1. Provide a logout option.
+2. End the active session after logout.
+3. Redirect the user to the login page.
+4. Require authentication before restricted pages can be opened again.",1. Provide a logout option.,High,Faizan Noor,UA-04.2,Identity and data,To Do,FR-004
+UA-04.4,UA-04,Sub-task,Document and demonstrate · UA-04,Staff accounts,1. Provide a logout option.,High,Faizan Noor,UA-04.3,Identity and data,To Do,FR-004
+E2,,Epic,Vehicle and Fleet Management,,,High,Faheem Ali,E1,Identity and data,In Review,
+VF-01,E2,Story,allow authorized users to add vehicle records containing the information required to identify and manage each rental vehicle.,"As a business owner, I want to add a vehicle with its details, so that it can be rented and managed. The system shall allow authorized users to add vehicle records containing the information required to identify and manage each rental vehicle.","1. Capture vehicle registration or fleet ID, make, model, vehicle type, and relevant details.
+2. Validate mandatory fields.
+3. Prevent duplicate vehicle identifiers.
+4. Save the record and display confirmation.",High,Faheem Ali,E1,Identity and data,In Review,FR-005
+VF-01.1,VF-01,Sub-task,Design and interface · VF-01,Add vehicle,"1. Capture vehicle registration or fleet ID, make, model, vehicle type, and relevant details.",High,Faheem Ali,E1,Identity and data,In Review,FR-005
+VF-01.2,VF-01,Sub-task,Data and validation · VF-01,"vehicles, bookings, maintenance","1. Capture vehicle registration or fleet ID, make, model, vehicle type, and relevant details.",High,Faheem Ali,VF-01.1,Identity and data,In Review,FR-005
+VF-01.3,VF-01,Sub-task,Integration and testing · VF-01,"1. Capture vehicle registration or fleet ID, make, model, vehicle type, and relevant details.
+2. Validate mandatory fields.
+3. Prevent duplicate vehicle identifiers.
+4. Save the record and display confirmation.","1. Capture vehicle registration or fleet ID, make, model, vehicle type, and relevant details.",High,Faheem Ali,VF-01.2,Identity and data,To Do,FR-005
+VF-01.4,VF-01,Sub-task,Document and demonstrate · VF-01,Add vehicle,"1. Capture vehicle registration or fleet ID, make, model, vehicle type, and relevant details.",High,Faheem Ali,VF-01.3,Identity and data,To Do,FR-005
+VF-02,E2,Story,"allow authorized users to edit, search, filter, and view vehicle information.","As a staff member, I want to search and view vehicles, and the owner to edit them, so that we always work with current details. The system shall allow authorized users to edit, search, filter, and view vehicle information.","1. Display saved vehicle records.
+2. Search by registration, fleet ID, make, or model.
+3. Filter by vehicle type or status.
+4. Display the selected vehicle’s current details.",High,Faheem Ali,E1,Identity and data,In Review,FR-006
+VF-02.1,VF-02,Sub-task,Design and interface · VF-02,Vehicles,1. Display saved vehicle records.,High,Faheem Ali,E1,Identity and data,In Review,FR-006
+VF-02.2,VF-02,Sub-task,Data and validation · VF-02,"vehicles, bookings, maintenance",1. Display saved vehicle records.,High,Faheem Ali,VF-02.1,Identity and data,In Review,FR-006
+VF-02.3,VF-02,Sub-task,Integration and testing · VF-02,"1. Display saved vehicle records.
+2. Search by registration, fleet ID, make, or model.
+3. Filter by vehicle type or status.
+4. Display the selected vehicle’s current details.",1. Display saved vehicle records.,High,Faheem Ali,VF-02.2,Identity and data,To Do,FR-006
+VF-02.4,VF-02,Sub-task,Document and demonstrate · VF-02,Vehicles,1. Display saved vehicle records.,High,Faheem Ali,VF-02.3,Identity and data,To Do,FR-006
+VF-03,E2,Story,allow authorized users to define and update rental rates for each vehicle or vehicle category.,"As a business owner, I want to set the daily rate of each vehicle, so that estimates use the correct price. The system shall allow authorized users to define and update rental rates for each vehicle or vehicle category.","1. Provide rate fields and applicable rate period.
+2. Validate that a rate is a non-negative amount.
+3. Save the current rate.
+4. Use the applicable rate when preparing a rental estimate.",High,Faheem Ali,E1,Identity and data,In Review,FR-007
+VF-03.1,VF-03,Sub-task,Design and interface · VF-03,Add vehicle,1. Provide rate fields and applicable rate period.,High,Faheem Ali,E1,Identity and data,In Review,FR-007
+VF-03.2,VF-03,Sub-task,Data and validation · VF-03,"vehicles, bookings, maintenance",1. Provide rate fields and applicable rate period.,High,Faheem Ali,VF-03.1,Identity and data,In Review,FR-007
+VF-03.3,VF-03,Sub-task,Integration and testing · VF-03,"1. Provide rate fields and applicable rate period.
+2. Validate that a rate is a non-negative amount.
+3. Save the current rate.
+4. Use the applicable rate when preparing a rental estimate.",1. Provide rate fields and applicable rate period.,High,Faheem Ali,VF-03.2,Identity and data,To Do,FR-007
+VF-03.4,VF-03,Sub-task,Document and demonstrate · VF-03,Add vehicle,1. Provide rate fields and applicable rate period.,High,Faheem Ali,VF-03.3,Identity and data,To Do,FR-007
+VF-04,E2,Story,display the current operational status of each vehicle.,"As a staff member, I want to see the current status of every vehicle, so that I know what can be rented. The system shall display the current operational status of each vehicle.","1. Support statuses such as Available, Reserved, Rented, Under Maintenance, and Unavailable.
+2. Show the status in vehicle search results.
+3. Show relevant booking or maintenance details to authorized users.",High,Faheem Ali,E1,Identity and data,In Review,FR-008
+VF-04.1,VF-04,Sub-task,Design and interface · VF-04,"Vehicles, Vehicle details","1. Support statuses such as Available, Reserved, Rented, Under Maintenance, and Unavailable.",High,Faheem Ali,E1,Identity and data,In Review,FR-008
+VF-04.2,VF-04,Sub-task,Data and validation · VF-04,"vehicles, bookings, maintenance","1. Support statuses such as Available, Reserved, Rented, Under Maintenance, and Unavailable.",High,Faheem Ali,VF-04.1,Identity and data,In Review,FR-008
+VF-04.3,VF-04,Sub-task,Integration and testing · VF-04,"1. Support statuses such as Available, Reserved, Rented, Under Maintenance, and Unavailable.
+2. Show the status in vehicle search results.
+3. Show relevant booking or maintenance details to authorized users.","1. Support statuses such as Available, Reserved, Rented, Under Maintenance, and Unavailable.",High,Faheem Ali,VF-04.2,Identity and data,To Do,FR-008
+VF-04.4,VF-04,Sub-task,Document and demonstrate · VF-04,"Vehicles, Vehicle details","1. Support statuses such as Available, Reserved, Rented, Under Maintenance, and Unavailable.",High,Faheem Ali,VF-04.3,Identity and data,To Do,FR-008
+VF-05,E2,Story,calculate vehicle availability for a requested rental period using existing confirmed bookings and maintenance restrictions.,"As a customer, I want to see only vehicles that are free for my dates, so that I do not choose one that is already booked. The system shall calculate vehicle availability for a requested rental period using existing confirmed bookings and maintenance restrictions.","1. Accept pickup and return dates or times.
+2. Check the requested period against existing reservations and active rentals.
+3. Exclude vehicles under maintenance or other restrictions.
+4. Display only vehicles available for the complete period.",High,Faheem Ali,E1,Identity and data,In Review,FR-009
+VF-05.1,VF-05,Sub-task,Design and interface · VF-05,Find a vehicle,1. Accept pickup and return dates or times.,High,Faheem Ali,E1,Identity and data,In Review,FR-009
+VF-05.2,VF-05,Sub-task,Data and validation · VF-05,"vehicles, bookings, maintenance",1. Accept pickup and return dates or times.,High,Faheem Ali,VF-05.1,Identity and data,In Review,FR-009
+VF-05.3,VF-05,Sub-task,Integration and testing · VF-05,"1. Accept pickup and return dates or times.
+2. Check the requested period against existing reservations and active rentals.
+3. Exclude vehicles under maintenance or other restrictions.
+4. Display only vehicles available for the complete period.",1. Accept pickup and return dates or times.,High,Faheem Ali,VF-05.2,Identity and data,To Do,FR-009
+VF-05.4,VF-05,Sub-task,Document and demonstrate · VF-05,Find a vehicle,1. Accept pickup and return dates or times.,High,Faheem Ali,VF-05.3,Identity and data,To Do,FR-009
+VF-06,E2,Story,"update vehicle status when a booking is confirmed, a rental starts, a vehicle is returned, or maintenance is registered or co","As a staff member, I want to have vehicle status change after each booking, rental, return and repair, so that I do not have to update it by hand. The system shall update vehicle status when a booking is confirmed, a rental starts, a vehicle is returned, or maintenance is registered or completed.","1. Apply the appropriate status after each relevant event.
+2. Prevent a maintenance-restricted vehicle from being offered as available.
+3. Restore availability only when no booking or maintenance restriction applies.
+4. Save the status change in the database.",High,Faheem Ali,E1,Identity and data,In Review,FR-010
+VF-06.1,VF-06,Sub-task,Design and interface · VF-06,Vehicle details,1. Apply the appropriate status after each relevant event.,High,Faheem Ali,E1,Identity and data,In Review,FR-010
+VF-06.2,VF-06,Sub-task,Data and validation · VF-06,"vehicles, bookings, maintenance",1. Apply the appropriate status after each relevant event.,High,Faheem Ali,VF-06.1,Identity and data,In Review,FR-010
+VF-06.3,VF-06,Sub-task,Integration and testing · VF-06,"1. Apply the appropriate status after each relevant event.
+2. Prevent a maintenance-restricted vehicle from being offered as available.
+3. Restore availability only when no booking or maintenance restriction applies.
+4. Save the status change in the database.",1. Apply the appropriate status after each relevant event.,High,Faheem Ali,VF-06.2,Identity and data,To Do,FR-010
+VF-06.4,VF-06,Sub-task,Document and demonstrate · VF-06,Vehicle details,1. Apply the appropriate status after each relevant event.,High,Faheem Ali,VF-06.3,Identity and data,To Do,FR-010
+E3,,Epic,Customer Management,,,High,Usman Ahmed,E1,Identity and data,In Review,
+CM-01,E3,Story,allow authorized users to register customer information required for vehicle rental.,"As a staff member, I want to save a customer’s contact, CNIC and licence details, so that we can rent a vehicle to them. The system shall allow authorized users to register customer information required for vehicle rental.","1. Capture customer name and contact information.
+2. Allow required identity or driving-licence details to be recorded according to business policy.
+3. Validate mandatory fields.
+4. Save the customer profile.",High,Usman Ahmed,E1,Identity and data,In Review,FR-011
+CM-01.1,CM-01,Sub-task,Design and interface · CM-01,Create account,1. Capture customer name and contact information.,High,Usman Ahmed,E1,Identity and data,In Review,FR-011
+CM-01.2,CM-01,Sub-task,Data and validation · CM-01,"customers, bookings",1. Capture customer name and contact information.,High,Usman Ahmed,CM-01.1,Identity and data,In Review,FR-011
+CM-01.3,CM-01,Sub-task,Integration and testing · CM-01,"1. Capture customer name and contact information.
+2. Allow required identity or driving-licence details to be recorded according to business policy.
+3. Validate mandatory fields.
+4. Save the customer profile.",1. Capture customer name and contact information.,High,Usman Ahmed,CM-01.2,Identity and data,To Do,FR-011
+CM-01.4,CM-01,Sub-task,Document and demonstrate · CM-01,Create account,1. Capture customer name and contact information.,High,Usman Ahmed,CM-01.3,Identity and data,To Do,FR-011
+CM-02,E3,Story,"allow authorized users to search, view, and update customer records.","As a staff member, I want to find and update a customer record, so that the details stay correct. The system shall allow authorized users to search, view, and update customer records.","1. Search by customer name, phone number, or customer ID.
+2. Display matching records.
+3. Allow permitted fields to be updated.
+4. Save validated changes.",High,Usman Ahmed,E1,Identity and data,In Review,FR-012
+CM-02.1,CM-02,Sub-task,Design and interface · CM-02,Customers,"1. Search by customer name, phone number, or customer ID.",High,Usman Ahmed,E1,Identity and data,In Review,FR-012
+CM-02.2,CM-02,Sub-task,Data and validation · CM-02,"customers, bookings","1. Search by customer name, phone number, or customer ID.",High,Usman Ahmed,CM-02.1,Identity and data,In Review,FR-012
+CM-02.3,CM-02,Sub-task,Integration and testing · CM-02,"1. Search by customer name, phone number, or customer ID.
+2. Display matching records.
+3. Allow permitted fields to be updated.
+4. Save validated changes.","1. Search by customer name, phone number, or customer ID.",High,Usman Ahmed,CM-02.2,Identity and data,To Do,FR-012
+CM-02.4,CM-02,Sub-task,Document and demonstrate · CM-02,Customers,"1. Search by customer name, phone number, or customer ID.",High,Usman Ahmed,CM-02.3,Identity and data,To Do,FR-012
+CM-03,E3,Story,associate each reservation and rental agreement with a customer record.,"As a staff member, I want to have every booking and agreement linked to a customer, so that we know who has each vehicle. The system shall associate each reservation and rental agreement with a customer record.","1. Require a customer to be selected or registered before a booking is confirmed.
+2. Display the associated customer on the booking record.
+3. Retain the relationship when the rental is completed.",High,Usman Ahmed,E1,Identity and data,In Review,FR-013
+CM-03.1,CM-03,Sub-task,Design and interface · CM-03,Customer history,1. Require a customer to be selected or registered before a booking is confirmed.,High,Usman Ahmed,E1,Identity and data,In Review,FR-013
+CM-03.2,CM-03,Sub-task,Data and validation · CM-03,"customers, bookings",1. Require a customer to be selected or registered before a booking is confirmed.,High,Usman Ahmed,CM-03.1,Identity and data,In Review,FR-013
+CM-03.3,CM-03,Sub-task,Integration and testing · CM-03,"1. Require a customer to be selected or registered before a booking is confirmed.
+2. Display the associated customer on the booking record.
+3. Retain the relationship when the rental is completed.",1. Require a customer to be selected or registered before a booking is confirmed.,High,Usman Ahmed,CM-03.2,Identity and data,To Do,FR-013
+CM-03.4,CM-03,Sub-task,Document and demonstrate · CM-03,Customer history,1. Require a customer to be selected or registered before a booking is confirmed.,High,Usman Ahmed,CM-03.3,Identity and data,To Do,FR-013
+CM-04,E3,Story,maintain a customer rental history for authorized users.,"As a staff member, I want to see a customer’s past rentals and balances, so that I can answer questions quickly. The system shall maintain a customer rental history for authorized users.","1. Display previous bookings and completed rentals for the selected customer.
+2. Show vehicle, rental period, booking status, and relevant payment summary.
+3. Restrict access to users with the required permission.",Medium,Usman Ahmed,E1,Identity and data,In Review,FR-014
+CM-04.1,CM-04,Sub-task,Design and interface · CM-04,Customer history,1. Display previous bookings and completed rentals for the selected customer.,Medium,Usman Ahmed,E1,Identity and data,In Review,FR-014
+CM-04.2,CM-04,Sub-task,Data and validation · CM-04,"customers, bookings",1. Display previous bookings and completed rentals for the selected customer.,Medium,Usman Ahmed,CM-04.1,Identity and data,In Review,FR-014
+CM-04.3,CM-04,Sub-task,Integration and testing · CM-04,"1. Display previous bookings and completed rentals for the selected customer.
+2. Show vehicle, rental period, booking status, and relevant payment summary.
+3. Restrict access to users with the required permission.",1. Display previous bookings and completed rentals for the selected customer.,Medium,Usman Ahmed,CM-04.2,Identity and data,To Do,FR-014
+CM-04.4,CM-04,Sub-task,Document and demonstrate · CM-04,Customer history,1. Display previous bookings and completed rentals for the selected customer.,Medium,Usman Ahmed,CM-04.3,Identity and data,To Do,FR-014
+E4,,Epic,Reservation and Booking Management,,,High,Faizan Noor,E2 E3,Rental cycle,In Review,
+RB-01,E4,Story,allow authorized users or customers through the booking interface to submit a vehicle reservation request.,"As a customer, I want to send a booking request with my dates, so that the office can reserve the vehicle for me. The system shall allow authorized users or customers through the booking interface to submit a vehicle reservation request.","1. Select a vehicle or vehicle category.
+2. Enter pickup and return dates or times.
+3. Provide or select customer details.
+4. Validate required booking information before submission.",High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-015
+RB-01.1,RB-01,Sub-task,Design and interface · RB-01,"Find a vehicle, Request a vehicle",1. Select a vehicle or vehicle category.,High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-015
+RB-01.2,RB-01,Sub-task,Data and validation · RB-01,"bookings, vehicles, customers",1. Select a vehicle or vehicle category.,High,Faizan Noor,RB-01.1,Rental cycle,In Review,FR-015
+RB-01.3,RB-01,Sub-task,Integration and testing · RB-01,"1. Select a vehicle or vehicle category.
+2. Enter pickup and return dates or times.
+3. Provide or select customer details.
+4. Validate required booking information before submission.",1. Select a vehicle or vehicle category.,High,Faizan Noor,RB-01.2,Rental cycle,To Do,FR-015
+RB-01.4,RB-01,Sub-task,Document and demonstrate · RB-01,"Find a vehicle, Request a vehicle",1. Select a vehicle or vehicle category.,High,Faizan Noor,RB-01.3,Rental cycle,To Do,FR-015
+RB-02,E4,Story,check the selected vehicle’s availability for the complete requested rental period before confirming a reservation.,"As a staff member, I want to have the whole period checked before a booking is confirmed, so that I never promise a vehicle that is not free. The system shall check the selected vehicle’s availability for the complete requested rental period before confirming a reservation.","1. Compare the requested period with existing confirmed bookings and active rentals.
+2. Check maintenance and unavailable status.
+3. Reject a conflicting request.
+4. Display the reason when the vehicle cannot be reserved.",High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-016
+RB-02.1,RB-02,Sub-task,Design and interface · RB-02,New booking,1. Compare the requested period with existing confirmed bookings and active rentals.,High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-016
+RB-02.2,RB-02,Sub-task,Data and validation · RB-02,"bookings, vehicles, customers",1. Compare the requested period with existing confirmed bookings and active rentals.,High,Faizan Noor,RB-02.1,Rental cycle,In Review,FR-016
+RB-02.3,RB-02,Sub-task,Integration and testing · RB-02,"1. Compare the requested period with existing confirmed bookings and active rentals.
+2. Check maintenance and unavailable status.
+3. Reject a conflicting request.
+4. Display the reason when the vehicle cannot be reserved.",1. Compare the requested period with existing confirmed bookings and active rentals.,High,Faizan Noor,RB-02.2,Rental cycle,To Do,FR-016
+RB-02.4,RB-02,Sub-task,Document and demonstrate · RB-02,New booking,1. Compare the requested period with existing confirmed bookings and active rentals.,High,Faizan Noor,RB-02.3,Rental cycle,To Do,FR-016
+RB-03,E4,Story,prevent two confirmed reservations from assigning the same vehicle for overlapping rental periods.,"As a business owner, I want to have overlapping bookings for one vehicle rejected, so that customers are not disappointed. The system shall prevent two confirmed reservations from assigning the same vehicle for overlapping rental periods.","1. Validate availability again at confirmation time.
+2. Prevent confirmation if another booking has reserved any overlapping period.
+3. Save the confirmed assignment only after validation succeeds.",High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-017
+RB-03.1,RB-03,Sub-task,Design and interface · RB-03,New booking,1. Validate availability again at confirmation time.,High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-017
+RB-03.2,RB-03,Sub-task,Data and validation · RB-03,"bookings, vehicles, customers",1. Validate availability again at confirmation time.,High,Faizan Noor,RB-03.1,Rental cycle,In Review,FR-017
+RB-03.3,RB-03,Sub-task,Integration and testing · RB-03,"1. Validate availability again at confirmation time.
+2. Prevent confirmation if another booking has reserved any overlapping period.
+3. Save the confirmed assignment only after validation succeeds.",1. Validate availability again at confirmation time.,High,Faizan Noor,RB-03.2,Rental cycle,To Do,FR-017
+RB-03.4,RB-03,Sub-task,Document and demonstrate · RB-03,New booking,1. Validate availability again at confirmation time.,High,Faizan Noor,RB-03.3,Rental cycle,To Do,FR-017
+RB-04,E4,Story,calculate an estimated rental fee using the selected vehicle’s rental rate and requested rental duration.,"As a customer, I want to see the estimated charge and deposit, so that I know the cost before I book. The system shall calculate an estimated rental fee using the selected vehicle’s rental rate and requested rental duration.","1. Read the applicable rental rate.
+2. Calculate the rental duration using the configured billing rule.
+3. Display the estimated charge before confirmation.
+4. Show any separately configured fees or deposits.",High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-018
+RB-04.1,RB-04,Sub-task,Design and interface · RB-04,"Request a vehicle, New booking",1. Read the applicable rental rate.,High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-018
+RB-04.2,RB-04,Sub-task,Data and validation · RB-04,"bookings, vehicles, customers",1. Read the applicable rental rate.,High,Faizan Noor,RB-04.1,Rental cycle,In Review,FR-018
+RB-04.3,RB-04,Sub-task,Integration and testing · RB-04,"1. Read the applicable rental rate.
+2. Calculate the rental duration using the configured billing rule.
+3. Display the estimated charge before confirmation.
+4. Show any separately configured fees or deposits.",1. Read the applicable rental rate.,High,Faizan Noor,RB-04.2,Rental cycle,To Do,FR-018
+RB-04.4,RB-04,Sub-task,Document and demonstrate · RB-04,"Request a vehicle, New booking",1. Read the applicable rental rate.,High,Faizan Noor,RB-04.3,Rental cycle,To Do,FR-018
+RB-05,E4,Story,"allow authorized users to confirm, modify, search, or cancel reservations according to their permissions.","As a staff member, I want to confirm, change, search and cancel bookings, so that bookings match what the customer wants. The system shall allow authorized users to confirm, modify, search, or cancel reservations according to their permissions.","1. Assign a unique booking reference.
+2. Record the current booking status.
+3. Validate availability when the vehicle or dates are changed.
+4. Save cancellation or modification details.",High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-019
+RB-05.1,RB-05,Sub-task,Design and interface · RB-05,"Bookings, Booking request",1. Assign a unique booking reference.,High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-019
+RB-05.2,RB-05,Sub-task,Data and validation · RB-05,"bookings, vehicles, customers",1. Assign a unique booking reference.,High,Faizan Noor,RB-05.1,Rental cycle,In Review,FR-019
+RB-05.3,RB-05,Sub-task,Integration and testing · RB-05,"1. Assign a unique booking reference.
+2. Record the current booking status.
+3. Validate availability when the vehicle or dates are changed.
+4. Save cancellation or modification details.",1. Assign a unique booking reference.,High,Faizan Noor,RB-05.2,Rental cycle,To Do,FR-019
+RB-05.4,RB-05,Sub-task,Document and demonstrate · RB-05,"Bookings, Booking request",1. Assign a unique booking reference.,High,Faizan Noor,RB-05.3,Rental cycle,To Do,FR-019
+RB-06,E4,Story,"maintain reservation information, including the vehicle, customer, rental period, estimated charges, and booking status.","As a staff member, I want to open a booking by its reference, so that I can see all its details in one place. The system shall maintain reservation information, including the vehicle, customer, rental period, estimated charges, and booking status.","1. Store all required booking fields.
+2. Retrieve the booking by its reference number.
+3. Display the correct booking details to authorized users.",High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-020
+RB-06.1,RB-06,Sub-task,Design and interface · RB-06,"My bookings, Bookings",1. Store all required booking fields.,High,Faizan Noor,E2 E3,Rental cycle,In Review,FR-020
+RB-06.2,RB-06,Sub-task,Data and validation · RB-06,"bookings, vehicles, customers",1. Store all required booking fields.,High,Faizan Noor,RB-06.1,Rental cycle,In Review,FR-020
+RB-06.3,RB-06,Sub-task,Integration and testing · RB-06,"1. Store all required booking fields.
+2. Retrieve the booking by its reference number.
+3. Display the correct booking details to authorized users.",1. Store all required booking fields.,High,Faizan Noor,RB-06.2,Rental cycle,To Do,FR-020
+RB-06.4,RB-06,Sub-task,Document and demonstrate · RB-06,"My bookings, Bookings",1. Store all required booking fields.,High,Faizan Noor,RB-06.3,Rental cycle,To Do,FR-020
+RB-07,E4,Story,provide booking confirmation details after a reservation is successfully confirmed.,"As a customer, I want to see my confirmed booking and what I have to pay, so that I know when to collect the vehicle. The system shall provide booking confirmation details after a reservation is successfully confirmed.","1. Display the booking reference and rental details.
+2. Include pickup and return information.
+3. Provide the estimated or agreed payment details.
+4. Make confirmation information available to the customer and authorized staff.",Medium,Faizan Noor,E2 E3,Rental cycle,In Review,FR-021
+RB-07.1,RB-07,Sub-task,Design and interface · RB-07,"My booking, Booking request",1. Display the booking reference and rental details.,Medium,Faizan Noor,E2 E3,Rental cycle,In Review,FR-021
+RB-07.2,RB-07,Sub-task,Data and validation · RB-07,"bookings, vehicles, customers",1. Display the booking reference and rental details.,Medium,Faizan Noor,RB-07.1,Rental cycle,In Review,FR-021
+RB-07.3,RB-07,Sub-task,Integration and testing · RB-07,"1. Display the booking reference and rental details.
+2. Include pickup and return information.
+3. Provide the estimated or agreed payment details.
+4. Make confirmation information available to the customer and authorized staff.",1. Display the booking reference and rental details.,Medium,Faizan Noor,RB-07.2,Rental cycle,To Do,FR-021
+RB-07.4,RB-07,Sub-task,Document and demonstrate · RB-07,"My booking, Booking request",1. Display the booking reference and rental details.,Medium,Faizan Noor,RB-07.3,Rental cycle,To Do,FR-021
+E5,,Epic,"Rental Agreements, Handover and Returns",,,High,Faheem Ali,E4,Rental cycle,In Review,
+RR-01,E5,Story,allow authorized users to create a rental agreement from a confirmed reservation.,"As a staff member, I want to make an agreement from a confirmed booking, so that the terms are recorded before handover. The system shall allow authorized users to create a rental agreement from a confirmed reservation.","1. Link the agreement to the relevant booking, vehicle, and customer.
+2. Include agreed rental dates, rate, and payment terms.
+3. Assign a unique agreement reference.
+4. Save the agreement record.",High,Faheem Ali,E4,Rental cycle,In Review,FR-022
+RR-01.1,RR-01,Sub-task,Design and interface · RR-01,Rental agreement,"1. Link the agreement to the relevant booking, vehicle, and customer.",High,Faheem Ali,E4,Rental cycle,In Review,FR-022
+RR-01.2,RR-01,Sub-task,Data and validation · RR-01,"agreements, bookings","1. Link the agreement to the relevant booking, vehicle, and customer.",High,Faheem Ali,RR-01.1,Rental cycle,In Review,FR-022
+RR-01.3,RR-01,Sub-task,Integration and testing · RR-01,"1. Link the agreement to the relevant booking, vehicle, and customer.
+2. Include agreed rental dates, rate, and payment terms.
+3. Assign a unique agreement reference.
+4. Save the agreement record.","1. Link the agreement to the relevant booking, vehicle, and customer.",High,Faheem Ali,RR-01.2,Rental cycle,To Do,FR-022
+RR-01.4,RR-01,Sub-task,Document and demonstrate · RR-01,Rental agreement,"1. Link the agreement to the relevant booking, vehicle, and customer.",High,Faheem Ali,RR-01.3,Rental cycle,To Do,FR-022
+RR-02,E5,Story,allow staff to record vehicle handover information when a rental begins.,"As a staff member, I want to record time, odometer, fuel and condition at handover, so that we can compare them at return. The system shall allow staff to record vehicle handover information when a rental begins.","1. Record handover date and time.
+2. Record odometer or mileage and fuel level when applicable.
+3. Record visible vehicle condition or damage notes.
+4. Link the handover record to the rental agreement.",High,Faheem Ali,E4,Rental cycle,In Review,FR-023
+RR-02.1,RR-02,Sub-task,Design and interface · RR-02,Hand over vehicle,1. Record handover date and time.,High,Faheem Ali,E4,Rental cycle,In Review,FR-023
+RR-02.2,RR-02,Sub-task,Data and validation · RR-02,"agreements, bookings",1. Record handover date and time.,High,Faheem Ali,RR-02.1,Rental cycle,In Review,FR-023
+RR-02.3,RR-02,Sub-task,Integration and testing · RR-02,"1. Record handover date and time.
+2. Record odometer or mileage and fuel level when applicable.
+3. Record visible vehicle condition or damage notes.
+4. Link the handover record to the rental agreement.",1. Record handover date and time.,High,Faheem Ali,RR-02.2,Rental cycle,To Do,FR-023
+RR-02.4,RR-02,Sub-task,Document and demonstrate · RR-02,Hand over vehicle,1. Record handover date and time.,High,Faheem Ali,RR-02.3,Rental cycle,To Do,FR-023
+RR-03,E5,Story,display the expected vehicle return date and time for an active rental.,"As a staff member, I want to see when each vehicle is due and which are late, so that I can call the customer in time. The system shall display the expected vehicle return date and time for an active rental.","1. Retrieve the agreed return date and time.
+2. Show the information in the active-rental record.
+3. Identify rentals whose expected return time has passed.",High,Faheem Ali,E4,Rental cycle,In Review,FR-024
+RR-03.1,RR-03,Sub-task,Design and interface · RR-03,Dashboard,1. Retrieve the agreed return date and time.,High,Faheem Ali,E4,Rental cycle,In Review,FR-024
+RR-03.2,RR-03,Sub-task,Data and validation · RR-03,"agreements, bookings",1. Retrieve the agreed return date and time.,High,Faheem Ali,RR-03.1,Rental cycle,In Review,FR-024
+RR-03.3,RR-03,Sub-task,Integration and testing · RR-03,"1. Retrieve the agreed return date and time.
+2. Show the information in the active-rental record.
+3. Identify rentals whose expected return time has passed.",1. Retrieve the agreed return date and time.,High,Faheem Ali,RR-03.2,Rental cycle,To Do,FR-024
+RR-03.4,RR-03,Sub-task,Document and demonstrate · RR-03,Dashboard,1. Retrieve the agreed return date and time.,High,Faheem Ali,RR-03.3,Rental cycle,To Do,FR-024
+RR-04,E5,Story,allow staff to record the completion of a vehicle return.,"As a staff member, I want to record time, odometer, fuel and condition at return, so that the rental is completed properly. The system shall allow staff to record the completion of a vehicle return.","1. Record actual return date and time.
+2. Record return mileage, fuel level, and vehicle condition when applicable.
+3. Record damage or other return observations.
+4. Save the completed return information.",High,Faheem Ali,E4,Rental cycle,In Review,FR-025
+RR-04.1,RR-04,Sub-task,Design and interface · RR-04,Return vehicle,1. Record actual return date and time.,High,Faheem Ali,E4,Rental cycle,In Review,FR-025
+RR-04.2,RR-04,Sub-task,Data and validation · RR-04,"agreements, bookings",1. Record actual return date and time.,High,Faheem Ali,RR-04.1,Rental cycle,In Review,FR-025
+RR-04.3,RR-04,Sub-task,Integration and testing · RR-04,"1. Record actual return date and time.
+2. Record return mileage, fuel level, and vehicle condition when applicable.
+3. Record damage or other return observations.
+4. Save the completed return information.",1. Record actual return date and time.,High,Faheem Ali,RR-04.2,Rental cycle,To Do,FR-025
+RR-04.4,RR-04,Sub-task,Document and demonstrate · RR-04,Return vehicle,1. Record actual return date and time.,High,Faheem Ali,RR-04.3,Rental cycle,To Do,FR-025
+RR-05,E5,Story,"calculate or record additional charges identified during vehicle return, including approved late-return or damage charges.","As a staff member, I want to add late or damage charges with a reason, so that the final account is fair and clear. The system shall calculate or record additional charges identified during vehicle return, including approved late-return or damage charges.","1. Display the agreed rental period and actual return time.
+2. Allow authorized users to enter approved additional charges.
+3. Include the charges in the final rental account.
+4. Retain a reason or note for each additional charge.",Medium,Faheem Ali,E4,Rental cycle,In Review,FR-026
+RR-05.1,RR-05,Sub-task,Design and interface · RR-05,Return vehicle,1. Display the agreed rental period and actual return time.,Medium,Faheem Ali,E4,Rental cycle,In Review,FR-026
+RR-05.2,RR-05,Sub-task,Data and validation · RR-05,"agreements, bookings",1. Display the agreed rental period and actual return time.,Medium,Faheem Ali,RR-05.1,Rental cycle,In Review,FR-026
+RR-05.3,RR-05,Sub-task,Integration and testing · RR-05,"1. Display the agreed rental period and actual return time.
+2. Allow authorized users to enter approved additional charges.
+3. Include the charges in the final rental account.
+4. Retain a reason or note for each additional charge.",1. Display the agreed rental period and actual return time.,Medium,Faheem Ali,RR-05.2,Rental cycle,To Do,FR-026
+RR-05.4,RR-05,Sub-task,Document and demonstrate · RR-05,Return vehicle,1. Display the agreed rental period and actual return time.,Medium,Faheem Ali,RR-05.3,Rental cycle,To Do,FR-026
+RR-06,E5,Story,update the rental and vehicle status after a return is completed.,"As a staff member, I want to have the rental and vehicle status updated after a return, so that the vehicle can be rented again or repaired. The system shall update the rental and vehicle status after a return is completed.","1. Mark the rental as Returned or Completed.
+2. Set the vehicle to Available only when no maintenance restriction applies.
+3. Otherwise set the vehicle to Under Maintenance or Unavailable.
+4. Save the status changes.",High,Faheem Ali,E4,Rental cycle,In Review,FR-027
+RR-06.1,RR-06,Sub-task,Design and interface · RR-06,Return vehicle,1. Mark the rental as Returned or Completed.,High,Faheem Ali,E4,Rental cycle,In Review,FR-027
+RR-06.2,RR-06,Sub-task,Data and validation · RR-06,"agreements, bookings",1. Mark the rental as Returned or Completed.,High,Faheem Ali,RR-06.1,Rental cycle,In Review,FR-027
+RR-06.3,RR-06,Sub-task,Integration and testing · RR-06,"1. Mark the rental as Returned or Completed.
+2. Set the vehicle to Available only when no maintenance restriction applies.
+3. Otherwise set the vehicle to Under Maintenance or Unavailable.
+4. Save the status changes.",1. Mark the rental as Returned or Completed.,High,Faheem Ali,RR-06.2,Rental cycle,To Do,FR-027
+RR-06.4,RR-06,Sub-task,Document and demonstrate · RR-06,Return vehicle,1. Mark the rental as Returned or Completed.,High,Faheem Ali,RR-06.3,Rental cycle,To Do,FR-027
+E6,,Epic,Payment and Expense Management,,,High,Usman Ahmed,E4,Finance and service,In Review,
+PE-01,E6,Story,allow authorized users to record rental payments and deposits against a booking or rental agreement.,"As a staff member, I want to record payments and deposits for a booking, so that we know what has been received. The system shall allow authorized users to record rental payments and deposits against a booking or rental agreement.","1. Select the linked booking or rental.
+2. Enter amount, payment date, method, and reference when available.
+3. Validate the amount and required fields.
+4. Save the payment record.",High,Usman Ahmed,E4,Finance and service,In Review,FR-028
+PE-01.1,PE-01,Sub-task,Design and interface · PE-01,Record a payment,1. Select the linked booking or rental.,High,Usman Ahmed,E4,Finance and service,In Review,FR-028
+PE-01.2,PE-01,Sub-task,Data and validation · PE-01,"payments, expenses, ledger",1. Select the linked booking or rental.,High,Usman Ahmed,PE-01.1,Finance and service,In Review,FR-028
+PE-01.3,PE-01,Sub-task,Integration and testing · PE-01,"1. Select the linked booking or rental.
+2. Enter amount, payment date, method, and reference when available.
+3. Validate the amount and required fields.
+4. Save the payment record.",1. Select the linked booking or rental.,High,Usman Ahmed,PE-01.2,Finance and service,To Do,FR-028
+PE-01.4,PE-01,Sub-task,Document and demonstrate · PE-01,Record a payment,1. Select the linked booking or rental.,High,Usman Ahmed,PE-01.3,Finance and service,To Do,FR-028
+PE-02,E6,Story,"calculate the total rental charge, amount paid, and outstanding balance for each rental.","As a staff member, I want to see the total, paid amount and balance, so that I collect the correct amount. The system shall calculate the total rental charge, amount paid, and outstanding balance for each rental.","1. Use the agreed rental charges and approved additional charges.
+2. Sum recorded payments.
+3. Display the outstanding amount.
+4. Update the balance after a new payment is recorded.",High,Usman Ahmed,E4,Finance and service,In Review,FR-029
+PE-02.1,PE-02,Sub-task,Design and interface · PE-02,"My booking, Record a payment",1. Use the agreed rental charges and approved additional charges.,High,Usman Ahmed,E4,Finance and service,In Review,FR-029
+PE-02.2,PE-02,Sub-task,Data and validation · PE-02,"payments, expenses, ledger",1. Use the agreed rental charges and approved additional charges.,High,Usman Ahmed,PE-02.1,Finance and service,In Review,FR-029
+PE-02.3,PE-02,Sub-task,Integration and testing · PE-02,"1. Use the agreed rental charges and approved additional charges.
+2. Sum recorded payments.
+3. Display the outstanding amount.
+4. Update the balance after a new payment is recorded.",1. Use the agreed rental charges and approved additional charges.,High,Usman Ahmed,PE-02.2,Finance and service,To Do,FR-029
+PE-02.4,PE-02,Sub-task,Document and demonstrate · PE-02,"My booking, Record a payment",1. Use the agreed rental charges and approved additional charges.,High,Usman Ahmed,PE-02.3,Finance and service,To Do,FR-029
+PE-03,E6,Story,support communication with a configured external payment processing system for electronic payments.,"As a customer, I want to pay for my booking online, so that I do not have to visit the office to pay. The system shall support communication with a configured external payment processing system for electronic payments.","1. Send the required payment request through the configured provider interface.
+2. Receive a transaction result or reference.
+3. Record successful and failed results appropriately.
+4. Do not mark a payment as successful without a confirmed provider response.",Medium,Usman Ahmed,E4,Finance and service,In Progress,FR-030
+PE-03.1,PE-03,Sub-task,Design and interface · PE-03,Online payment,1. Send the required payment request through the configured provider interface.,Medium,Usman Ahmed,E4,Finance and service,To Do,FR-030
+PE-03.2,PE-03,Sub-task,Data and validation · PE-03,"payments, expenses, ledger",1. Send the required payment request through the configured provider interface.,Medium,Usman Ahmed,PE-03.1,Finance and service,To Do,FR-030
+PE-03.3,PE-03,Sub-task,Integration and testing · PE-03,"1. Send the required payment request through the configured provider interface.
+2. Receive a transaction result or reference.
+3. Record successful and failed results appropriately.
+4. Do not mark a payment as successful without a confirmed provider response.",1. Send the required payment request through the configured provider interface.,Medium,Usman Ahmed,PE-03.2,Finance and service,To Do,FR-030
+PE-03.4,PE-03,Sub-task,Document and demonstrate · PE-03,Online payment,1. Send the required payment request through the configured provider interface.,Medium,Usman Ahmed,PE-03.3,Finance and service,To Do,FR-030
+PE-04,E6,Story,generate or display a payment receipt for a recorded payment.,"As a customer, I want to get a receipt for each payment, so that I have proof of payment. The system shall generate or display a payment receipt for a recorded payment.","1. Include receipt number, date, customer, rental reference, amount, and method.
+2. Show the updated paid and outstanding amount.
+3. Allow an authorized user to print or provide the receipt.",High,Usman Ahmed,E4,Finance and service,In Review,FR-031
+PE-04.1,PE-04,Sub-task,Design and interface · PE-04,Payment receipt,"1. Include receipt number, date, customer, rental reference, amount, and method.",High,Usman Ahmed,E4,Finance and service,In Review,FR-031
+PE-04.2,PE-04,Sub-task,Data and validation · PE-04,"payments, expenses, ledger","1. Include receipt number, date, customer, rental reference, amount, and method.",High,Usman Ahmed,PE-04.1,Finance and service,In Review,FR-031
+PE-04.3,PE-04,Sub-task,Integration and testing · PE-04,"1. Include receipt number, date, customer, rental reference, amount, and method.
+2. Show the updated paid and outstanding amount.
+3. Allow an authorized user to print or provide the receipt.","1. Include receipt number, date, customer, rental reference, amount, and method.",High,Usman Ahmed,PE-04.2,Finance and service,To Do,FR-031
+PE-04.4,PE-04,Sub-task,Document and demonstrate · PE-04,Payment receipt,"1. Include receipt number, date, customer, rental reference, amount, and method.",High,Usman Ahmed,PE-04.3,Finance and service,To Do,FR-031
+PE-05,E6,Story,"allow authorized users to record business expenses, including vehicle servicing, repairs, and other operating costs.","As a staff member, I want to record expenses with category, amount and date, so that costs are included in reports. The system shall allow authorized users to record business expenses, including vehicle servicing, repairs, and other operating costs.","1. Enter expense description, category, amount, and date.
+2. Link an expense to a vehicle or maintenance record when applicable.
+3. Validate and save the expense.
+4. Make the expense available for financial reports.",High,Usman Ahmed,E4,Finance and service,In Review,FR-032
+PE-05.1,PE-05,Sub-task,Design and interface · PE-05,Expenses,"1. Enter expense description, category, amount, and date.",High,Usman Ahmed,E4,Finance and service,In Review,FR-032
+PE-05.2,PE-05,Sub-task,Data and validation · PE-05,"payments, expenses, ledger","1. Enter expense description, category, amount, and date.",High,Usman Ahmed,PE-05.1,Finance and service,In Review,FR-032
+PE-05.3,PE-05,Sub-task,Integration and testing · PE-05,"1. Enter expense description, category, amount, and date.
+2. Link an expense to a vehicle or maintenance record when applicable.
+3. Validate and save the expense.
+4. Make the expense available for financial reports.","1. Enter expense description, category, amount, and date.",High,Usman Ahmed,PE-05.2,Finance and service,To Do,FR-032
+PE-05.4,PE-05,Sub-task,Document and demonstrate · PE-05,Expenses,"1. Enter expense description, category, amount, and date.",High,Usman Ahmed,PE-05.3,Finance and service,To Do,FR-032
+PE-06,E6,Story,maintain payment and expense histories for review by authorized users.,"As a staff member, I want to search payments and expenses, so that I can find any past record. The system shall maintain payment and expense histories for review by authorized users.","1. Display saved payment and expense records.
+2. Allow search or filtering by date, reference, vehicle, or category where relevant.
+3. Display the correct record details.",Medium,Usman Ahmed,E4,Finance and service,In Review,FR-033
+PE-06.1,PE-06,Sub-task,Design and interface · PE-06,Expenses,1. Display saved payment and expense records.,Medium,Usman Ahmed,E4,Finance and service,In Review,FR-033
+PE-06.2,PE-06,Sub-task,Data and validation · PE-06,"payments, expenses, ledger",1. Display saved payment and expense records.,Medium,Usman Ahmed,PE-06.1,Finance and service,In Review,FR-033
+PE-06.3,PE-06,Sub-task,Integration and testing · PE-06,"1. Display saved payment and expense records.
+2. Allow search or filtering by date, reference, vehicle, or category where relevant.
+3. Display the correct record details.",1. Display saved payment and expense records.,Medium,Usman Ahmed,PE-06.2,Finance and service,To Do,FR-033
+PE-06.4,PE-06,Sub-task,Document and demonstrate · PE-06,Expenses,1. Display saved payment and expense records.,Medium,Usman Ahmed,PE-06.3,Finance and service,To Do,FR-033
+PE-07,E6,Story,include recorded rental income and business expenses in the relevant financial summaries.,"As a business owner, I want to have income and expenses included in the totals, so that profit or loss is correct. The system shall include recorded rental income and business expenses in the relevant financial summaries.","1. Use completed and recorded transaction data.
+2. Include approved maintenance and operating expenses.
+3. Display totals for the selected reporting period.
+4. Apply the defined profit/loss calculation consistently.",High,Usman Ahmed,E4,Finance and service,In Review,FR-034
+PE-07.1,PE-07,Sub-task,Design and interface · PE-07,Revenue and profit,1. Use completed and recorded transaction data.,High,Usman Ahmed,E4,Finance and service,In Review,FR-034
+PE-07.2,PE-07,Sub-task,Data and validation · PE-07,"payments, expenses, ledger",1. Use completed and recorded transaction data.,High,Usman Ahmed,PE-07.1,Finance and service,In Review,FR-034
+PE-07.3,PE-07,Sub-task,Integration and testing · PE-07,"1. Use completed and recorded transaction data.
+2. Include approved maintenance and operating expenses.
+3. Display totals for the selected reporting period.
+4. Apply the defined profit/loss calculation consistently.",1. Use completed and recorded transaction data.,High,Usman Ahmed,PE-07.2,Finance and service,To Do,FR-034
+PE-07.4,PE-07,Sub-task,Document and demonstrate · PE-07,Revenue and profit,1. Use completed and recorded transaction data.,High,Usman Ahmed,PE-07.3,Finance and service,To Do,FR-034
+E7,,Epic,Vehicle Maintenance Management,,,High,Faizan Noor,E2,Finance and service,In Review,
+VM-01,E7,Story,allow authorized users to create maintenance and repair records for rental vehicles.,"As a staff member, I want to record servicing and repair work for a vehicle, so that the work and its cost are not forgotten. The system shall allow authorized users to create maintenance and repair records for rental vehicles.","1. Select the relevant vehicle.
+2. Enter maintenance type, description, service provider, and date.
+3. Record estimated or actual cost when known.
+4. Save the maintenance record.",High,Faizan Noor,E2,Finance and service,In Review,FR-035
+VM-01.1,VM-01,Sub-task,Design and interface · VM-01,Add maintenance,1. Select the relevant vehicle.,High,Faizan Noor,E2,Finance and service,In Review,FR-035
+VM-01.2,VM-01,Sub-task,Data and validation · VM-01,"maintenance, expenses",1. Select the relevant vehicle.,High,Faizan Noor,VM-01.1,Finance and service,In Review,FR-035
+VM-01.3,VM-01,Sub-task,Integration and testing · VM-01,"1. Select the relevant vehicle.
+2. Enter maintenance type, description, service provider, and date.
+3. Record estimated or actual cost when known.
+4. Save the maintenance record.",1. Select the relevant vehicle.,High,Faizan Noor,VM-01.2,Finance and service,To Do,FR-035
+VM-01.4,VM-01,Sub-task,Document and demonstrate · VM-01,Add maintenance,1. Select the relevant vehicle.,High,Faizan Noor,VM-01.3,Finance and service,To Do,FR-035
+VM-02,E7,Story,allow authorized users to mark a vehicle as unavailable when maintenance or repair is required.,"As a staff member, I want to mark a vehicle as under maintenance, so that it is not offered to customers. The system shall allow authorized users to mark a vehicle as unavailable when maintenance or repair is required.","1. Record the maintenance restriction and expected service period where available.
+2. Change vehicle status to Under Maintenance or Unavailable.
+3. Exclude the vehicle from availability results during the restriction.",High,Faizan Noor,E2,Finance and service,In Review,FR-036
+VM-02.1,VM-02,Sub-task,Design and interface · VM-02,Add maintenance,1. Record the maintenance restriction and expected service period where available.,High,Faizan Noor,E2,Finance and service,In Review,FR-036
+VM-02.2,VM-02,Sub-task,Data and validation · VM-02,"maintenance, expenses",1. Record the maintenance restriction and expected service period where available.,High,Faizan Noor,VM-02.1,Finance and service,In Review,FR-036
+VM-02.3,VM-02,Sub-task,Integration and testing · VM-02,"1. Record the maintenance restriction and expected service period where available.
+2. Change vehicle status to Under Maintenance or Unavailable.
+3. Exclude the vehicle from availability results during the restriction.",1. Record the maintenance restriction and expected service period where available.,High,Faizan Noor,VM-02.2,Finance and service,To Do,FR-036
+VM-02.4,VM-02,Sub-task,Document and demonstrate · VM-02,Add maintenance,1. Record the maintenance restriction and expected service period where available.,High,Faizan Noor,VM-02.3,Finance and service,To Do,FR-036
+VM-03,E7,Story,allow authorized users to update maintenance status when servicing or repair is completed.,"As a staff member, I want to record when maintenance is completed, so that the vehicle can be rented again. The system shall allow authorized users to update maintenance status when servicing or repair is completed.","1. Record completion date and service details.
+2. Update the maintenance record.
+3. Return the vehicle to Available only if no other booking or restriction applies.",High,Faizan Noor,E2,Finance and service,In Review,FR-037
+VM-03.1,VM-03,Sub-task,Design and interface · VM-03,Add maintenance,1. Record completion date and service details.,High,Faizan Noor,E2,Finance and service,In Review,FR-037
+VM-03.2,VM-03,Sub-task,Data and validation · VM-03,"maintenance, expenses",1. Record completion date and service details.,High,Faizan Noor,VM-03.1,Finance and service,In Review,FR-037
+VM-03.3,VM-03,Sub-task,Integration and testing · VM-03,"1. Record completion date and service details.
+2. Update the maintenance record.
+3. Return the vehicle to Available only if no other booking or restriction applies.",1. Record completion date and service details.,High,Faizan Noor,VM-03.2,Finance and service,To Do,FR-037
+VM-03.4,VM-03,Sub-task,Document and demonstrate · VM-03,Add maintenance,1. Record completion date and service details.,High,Faizan Noor,VM-03.3,Finance and service,To Do,FR-037
+VM-04,E7,Story,maintain a maintenance history for each vehicle.,"As a staff member, I want to see the maintenance history of a vehicle, so that we know its condition. The system shall maintain a maintenance history for each vehicle.","1. Display previous maintenance and repair records.
+2. Include service date, description, provider, and cost when recorded.
+3. Allow authorized users to retrieve the history by vehicle.",Medium,Faizan Noor,E2,Finance and service,In Review,FR-038
+VM-04.1,VM-04,Sub-task,Design and interface · VM-04,Vehicle details,1. Display previous maintenance and repair records.,Medium,Faizan Noor,E2,Finance and service,In Review,FR-038
+VM-04.2,VM-04,Sub-task,Data and validation · VM-04,"maintenance, expenses",1. Display previous maintenance and repair records.,Medium,Faizan Noor,VM-04.1,Finance and service,In Review,FR-038
+VM-04.3,VM-04,Sub-task,Integration and testing · VM-04,"1. Display previous maintenance and repair records.
+2. Include service date, description, provider, and cost when recorded.
+3. Allow authorized users to retrieve the history by vehicle.",1. Display previous maintenance and repair records.,Medium,Faizan Noor,VM-04.2,Finance and service,To Do,FR-038
+VM-04.4,VM-04,Sub-task,Document and demonstrate · VM-04,Vehicle details,1. Display previous maintenance and repair records.,Medium,Faizan Noor,VM-04.3,Finance and service,To Do,FR-038
+VM-05,E7,Story,notify or visibly alert authorized users about scheduled or overdue maintenance.,"As a staff member, I want to be alerted about due and overdue maintenance, so that vehicles are serviced on time. The system shall notify or visibly alert authorized users about scheduled or overdue maintenance.","1. Display maintenance due information based on saved schedules.
+2. Identify overdue service records.
+3. Show the related vehicle and maintenance details.",Medium,Faizan Noor,E2,Finance and service,In Review,FR-039
+VM-05.1,VM-05,Sub-task,Design and interface · VM-05,"Dashboard, Maintenance",1. Display maintenance due information based on saved schedules.,Medium,Faizan Noor,E2,Finance and service,In Review,FR-039
+VM-05.2,VM-05,Sub-task,Data and validation · VM-05,"maintenance, expenses",1. Display maintenance due information based on saved schedules.,Medium,Faizan Noor,VM-05.1,Finance and service,In Review,FR-039
+VM-05.3,VM-05,Sub-task,Integration and testing · VM-05,"1. Display maintenance due information based on saved schedules.
+2. Identify overdue service records.
+3. Show the related vehicle and maintenance details.",1. Display maintenance due information based on saved schedules.,Medium,Faizan Noor,VM-05.2,Finance and service,To Do,FR-039
+VM-05.4,VM-05,Sub-task,Document and demonstrate · VM-05,"Dashboard, Maintenance",1. Display maintenance due information based on saved schedules.,Medium,Faizan Noor,VM-05.3,Finance and service,To Do,FR-039
+E8,,Epic,Dashboard and Business Reports,,,High,Faheem Ali,E6 E7,Review and release,In Review,
+DR-01,E8,Story,provide a dashboard summarizing important rental business information.,"As a business owner, I want to see vehicles, bookings, returns and maintenance on one page, so that I know what needs attention today. The system shall provide a dashboard summarizing important rental business information.","1. Display vehicle availability and status totals.
+2. Display current bookings and active rentals.
+3. Display upcoming and overdue returns.
+4. Display pending maintenance and relevant financial summaries.",High,Faheem Ali,E6 E7,Review and release,In Review,FR-040
+DR-01.1,DR-01,Sub-task,Design and interface · DR-01,Dashboard,1. Display vehicle availability and status totals.,High,Faheem Ali,E6 E7,Review and release,In Review,FR-040
+DR-01.2,DR-01,Sub-task,Data and validation · DR-01,"ledger, payments, expenses",1. Display vehicle availability and status totals.,High,Faheem Ali,DR-01.1,Review and release,In Review,FR-040
+DR-01.3,DR-01,Sub-task,Integration and testing · DR-01,"1. Display vehicle availability and status totals.
+2. Display current bookings and active rentals.
+3. Display upcoming and overdue returns.
+4. Display pending maintenance and relevant financial summaries.",1. Display vehicle availability and status totals.,High,Faheem Ali,DR-01.2,Review and release,To Do,FR-040
+DR-01.4,DR-01,Sub-task,Document and demonstrate · DR-01,Dashboard,1. Display vehicle availability and status totals.,High,Faheem Ali,DR-01.3,Review and release,To Do,FR-040
+DR-02,E8,Story,generate monthly and yearly rental revenue reports.,"As a business owner, I want to see revenue for a month or a year, so that I can follow the business. The system shall generate monthly and yearly rental revenue reports.","1. Allow selection of a month or year.
+2. Calculate rental revenue from recorded rental transactions.
+3. Display the correct reporting period.
+4. Present results in a readable table or graph.",High,Faheem Ali,E6 E7,Review and release,In Review,FR-041
+DR-02.1,DR-02,Sub-task,Design and interface · DR-02,Revenue and profit,1. Allow selection of a month or year.,High,Faheem Ali,E6 E7,Review and release,In Review,FR-041
+DR-02.2,DR-02,Sub-task,Data and validation · DR-02,"ledger, payments, expenses",1. Allow selection of a month or year.,High,Faheem Ali,DR-02.1,Review and release,In Review,FR-041
+DR-02.3,DR-02,Sub-task,Integration and testing · DR-02,"1. Allow selection of a month or year.
+2. Calculate rental revenue from recorded rental transactions.
+3. Display the correct reporting period.
+4. Present results in a readable table or graph.",1. Allow selection of a month or year.,High,Faheem Ali,DR-02.2,Review and release,To Do,FR-041
+DR-02.4,DR-02,Sub-task,Document and demonstrate · DR-02,Revenue and profit,1. Allow selection of a month or year.,High,Faheem Ali,DR-02.3,Review and release,To Do,FR-041
+DR-03,E8,Story,generate monthly and yearly expense and profit/loss summaries.,"As a business owner, I want to see expenses and profit or loss, so that I can make better decisions. The system shall generate monthly and yearly expense and profit/loss summaries.","1. Calculate recorded business expenses for the selected period.
+2. Calculate profit or loss using the defined financial formula.
+3. Display the results through graphs or summaries.
+4. Use the same source records as the transaction modules.",High,Faheem Ali,E6 E7,Review and release,In Review,FR-042
+DR-03.1,DR-03,Sub-task,Design and interface · DR-03,Revenue and profit,1. Calculate recorded business expenses for the selected period.,High,Faheem Ali,E6 E7,Review and release,In Review,FR-042
+DR-03.2,DR-03,Sub-task,Data and validation · DR-03,"ledger, payments, expenses",1. Calculate recorded business expenses for the selected period.,High,Faheem Ali,DR-03.1,Review and release,In Review,FR-042
+DR-03.3,DR-03,Sub-task,Integration and testing · DR-03,"1. Calculate recorded business expenses for the selected period.
+2. Calculate profit or loss using the defined financial formula.
+3. Display the results through graphs or summaries.
+4. Use the same source records as the transaction modules.",1. Calculate recorded business expenses for the selected period.,High,Faheem Ali,DR-03.2,Review and release,To Do,FR-042
+DR-03.4,DR-03,Sub-task,Document and demonstrate · DR-03,Revenue and profit,1. Calculate recorded business expenses for the selected period.,High,Faheem Ali,DR-03.3,Review and release,To Do,FR-042
+DR-04,E8,Story,"allow authorized users to review booking, rental, vehicle, payment, and maintenance reports.","As a business owner, I want to see lists of bookings, rentals, vehicles, payments and maintenance for chosen dates, so that I can check the details. The system shall allow authorized users to review booking, rental, vehicle, payment, and maintenance reports.","1. Provide appropriate report categories.
+2. Allow selection of a relevant reporting period or filter.
+3. Display records that match the selected criteria.",Medium,Faheem Ali,E6 E7,Review and release,In Review,FR-043
+DR-04.1,DR-04,Sub-task,Design and interface · DR-04,Lists of records,1. Provide appropriate report categories.,Medium,Faheem Ali,E6 E7,Review and release,In Review,FR-043
+DR-04.2,DR-04,Sub-task,Data and validation · DR-04,"ledger, payments, expenses",1. Provide appropriate report categories.,Medium,Faheem Ali,DR-04.1,Review and release,In Review,FR-043
+DR-04.3,DR-04,Sub-task,Integration and testing · DR-04,"1. Provide appropriate report categories.
+2. Allow selection of a relevant reporting period or filter.
+3. Display records that match the selected criteria.",1. Provide appropriate report categories.,Medium,Faheem Ali,DR-04.2,Review and release,To Do,FR-043
+DR-04.4,DR-04,Sub-task,Document and demonstrate · DR-04,Lists of records,1. Provide appropriate report categories.,Medium,Faheem Ali,DR-04.3,Review and release,To Do,FR-043
+DR-05,E8,Story,allow authorized users to print or export supported reports and rental documents.,"As a business owner, I want to print or download reports and documents, so that I can share and keep them. The system shall allow authorized users to print or export supported reports and rental documents.","1. Provide a print or export option for supported outputs.
+2. Preserve the displayed report values.
+3. Ensure document labels and totals are readable.",Medium,Faheem Ali,E6 E7,Review and release,In Review,FR-044
+DR-05.1,DR-05,Sub-task,Design and interface · DR-05,"Rental agreement, Lists of records",1. Provide a print or export option for supported outputs.,Medium,Faheem Ali,E6 E7,Review and release,In Review,FR-044
+DR-05.2,DR-05,Sub-task,Data and validation · DR-05,"ledger, payments, expenses",1. Provide a print or export option for supported outputs.,Medium,Faheem Ali,DR-05.1,Review and release,In Review,FR-044
+DR-05.3,DR-05,Sub-task,Integration and testing · DR-05,"1. Provide a print or export option for supported outputs.
+2. Preserve the displayed report values.
+3. Ensure document labels and totals are readable.",1. Provide a print or export option for supported outputs.,Medium,Faheem Ali,DR-05.2,Review and release,To Do,FR-044
+DR-05.4,DR-05,Sub-task,Document and demonstrate · DR-05,"Rental agreement, Lists of records",1. Provide a print or export option for supported outputs.,Medium,Faheem Ali,DR-05.3,Review and release,To Do,FR-044
+DR-06,E8,Story,keep dashboard and report information consistent with saved business records.,"As a business owner, I want to have totals calculated from the saved records, so that I can trust the numbers. The system shall keep dashboard and report information consistent with saved business records.","1. Read current saved vehicle, booking, payment, and expense data.
+2. Recalculate totals when source records are updated.
+3. Display the selected time period and data context clearly.",High,Faheem Ali,E6 E7,Review and release,In Review,FR-045
+DR-06.1,DR-06,Sub-task,Design and interface · DR-06,Dashboard,"1. Read current saved vehicle, booking, payment, and expense data.",High,Faheem Ali,E6 E7,Review and release,In Review,FR-045
+DR-06.2,DR-06,Sub-task,Data and validation · DR-06,"ledger, payments, expenses","1. Read current saved vehicle, booking, payment, and expense data.",High,Faheem Ali,DR-06.1,Review and release,In Review,FR-045
+DR-06.3,DR-06,Sub-task,Integration and testing · DR-06,"1. Read current saved vehicle, booking, payment, and expense data.
+2. Recalculate totals when source records are updated.
+3. Display the selected time period and data context clearly.","1. Read current saved vehicle, booking, payment, and expense data.",High,Faheem Ali,DR-06.2,Review and release,To Do,FR-045
+DR-06.4,DR-06,Sub-task,Document and demonstrate · DR-06,Dashboard,"1. Read current saved vehicle, booking, payment, and expense data.",High,Faheem Ali,DR-06.3,Review and release,To Do,FR-045
+E9,,Epic,Non-Functional Requirements,,,High,Usman Ahmed,E1,Review and release,In Review,
+NFR-01,E9,Task,Browser Compatibility,"As a user, I want browser compatibility so that I can rely on the rental service. The system shall work on major modern web browsers.","1. Main pages load on each supported browser.
+2. Forms, menus, and tables display correctly.",High,Usman Ahmed,E1,Review and release,In Progress,NFR-01
+NFR-01.1,NFR-01,Sub-task,Design and interface · NFR-01,All screens,1. Main pages load on each supported browser.,High,Usman Ahmed,E1,Review and release,To Do,NFR-01
+NFR-01.2,NFR-01,Sub-task,Data and validation · NFR-01,Cross-cutting,1. Main pages load on each supported browser.,High,Usman Ahmed,NFR-01.1,Review and release,To Do,NFR-01
+NFR-01.3,NFR-01,Sub-task,Integration and testing · NFR-01,"1. Main pages load on each supported browser.
+2. Forms, menus, and tables display correctly.",1. Main pages load on each supported browser.,High,Usman Ahmed,NFR-01.2,Review and release,To Do,NFR-01
+NFR-01.4,NFR-01,Sub-task,Document and demonstrate · NFR-01,All screens,1. Main pages load on each supported browser.,High,Usman Ahmed,NFR-01.3,Review and release,To Do,NFR-01
+NFR-02,E9,Task,Performance,"As a user, I want performance so that I can rely on the rental service. The system shall retrieve and display requested vehicle, booking, customer, and payment details within three seconds under normal operating conditions.","1. Common searches complete within 3 seconds in the agreed test environment.
+2. No unnecessary page delay occurs during routine operations.",High,Usman Ahmed,E1,Review and release,In Progress,NFR-02
+NFR-02.1,NFR-02,Sub-task,Design and interface · NFR-02,All screens,1. Common searches complete within 3 seconds in the agreed test environment.,High,Usman Ahmed,E1,Review and release,To Do,NFR-02
+NFR-02.2,NFR-02,Sub-task,Data and validation · NFR-02,Cross-cutting,1. Common searches complete within 3 seconds in the agreed test environment.,High,Usman Ahmed,NFR-02.1,Review and release,To Do,NFR-02
+NFR-02.3,NFR-02,Sub-task,Integration and testing · NFR-02,"1. Common searches complete within 3 seconds in the agreed test environment.
+2. No unnecessary page delay occurs during routine operations.",1. Common searches complete within 3 seconds in the agreed test environment.,High,Usman Ahmed,NFR-02.2,Review and release,To Do,NFR-02
+NFR-02.4,NFR-02,Sub-task,Document and demonstrate · NFR-02,All screens,1. Common searches complete within 3 seconds in the agreed test environment.,High,Usman Ahmed,NFR-02.3,Review and release,To Do,NFR-02
+NFR-03,E9,Task,Authentication,"As a user, I want authentication so that I can rely on the rental service. The system shall require valid login credentials before restricted information or functions can be accessed.","1. Invalid credentials are rejected.
+2. Restricted pages cannot be opened without authentication.",High,Usman Ahmed,E1,Review and release,In Progress,NFR-03
+NFR-03.1,NFR-03,Sub-task,Design and interface · NFR-03,All screens,1. Invalid credentials are rejected.,High,Usman Ahmed,E1,Review and release,To Do,NFR-03
+NFR-03.2,NFR-03,Sub-task,Data and validation · NFR-03,Cross-cutting,1. Invalid credentials are rejected.,High,Usman Ahmed,NFR-03.1,Review and release,To Do,NFR-03
+NFR-03.3,NFR-03,Sub-task,Integration and testing · NFR-03,"1. Invalid credentials are rejected.
+2. Restricted pages cannot be opened without authentication.",1. Invalid credentials are rejected.,High,Usman Ahmed,NFR-03.2,Review and release,To Do,NFR-03
+NFR-03.4,NFR-03,Sub-task,Document and demonstrate · NFR-03,All screens,1. Invalid credentials are rejected.,High,Usman Ahmed,NFR-03.3,Review and release,To Do,NFR-03
+NFR-04,E9,Task,Authorization,"As a user, I want authorization so that I can rely on the rental service. The system shall prevent users from performing actions outside their assigned role or permissions.","1. User permissions are checked for restricted actions.
+2. Unauthorized access attempts are denied.",High,Usman Ahmed,E1,Review and release,In Progress,NFR-04
+NFR-04.1,NFR-04,Sub-task,Design and interface · NFR-04,All screens,1. User permissions are checked for restricted actions.,High,Usman Ahmed,E1,Review and release,To Do,NFR-04
+NFR-04.2,NFR-04,Sub-task,Data and validation · NFR-04,Cross-cutting,1. User permissions are checked for restricted actions.,High,Usman Ahmed,NFR-04.1,Review and release,To Do,NFR-04
+NFR-04.3,NFR-04,Sub-task,Integration and testing · NFR-04,"1. User permissions are checked for restricted actions.
+2. Unauthorized access attempts are denied.",1. User permissions are checked for restricted actions.,High,Usman Ahmed,NFR-04.2,Review and release,To Do,NFR-04
+NFR-04.4,NFR-04,Sub-task,Document and demonstrate · NFR-04,All screens,1. User permissions are checked for restricted actions.,High,Usman Ahmed,NFR-04.3,Review and release,To Do,NFR-04
+NFR-05,E9,Task,Data Confidentiality,"As a user, I want data confidentiality so that I can rely on the rental service. The system shall protect confidential customer and business information from unauthorized access.","1. Restricted information is visible only to permitted roles.
+2. Communication with the hosted application uses an appropriate secure channel.",High,Usman Ahmed,E1,Review and release,In Progress,NFR-05
+NFR-05.1,NFR-05,Sub-task,Design and interface · NFR-05,All screens,1. Restricted information is visible only to permitted roles.,High,Usman Ahmed,E1,Review and release,To Do,NFR-05
+NFR-05.2,NFR-05,Sub-task,Data and validation · NFR-05,Cross-cutting,1. Restricted information is visible only to permitted roles.,High,Usman Ahmed,NFR-05.1,Review and release,To Do,NFR-05
+NFR-05.3,NFR-05,Sub-task,Integration and testing · NFR-05,"1. Restricted information is visible only to permitted roles.
+2. Communication with the hosted application uses an appropriate secure channel.",1. Restricted information is visible only to permitted roles.,High,Usman Ahmed,NFR-05.2,Review and release,To Do,NFR-05
+NFR-05.4,NFR-05,Sub-task,Document and demonstrate · NFR-05,All screens,1. Restricted information is visible only to permitted roles.,High,Usman Ahmed,NFR-05.3,Review and release,To Do,NFR-05
+NFR-06,E9,Task,Usability,"As a user, I want usability so that I can rely on the rental service. The system shall provide a clear and accessible interface suitable for rental owners and employees with basic computer knowledge.","1. Menus and labels are understandable.
+2. Common tasks can be completed without unnecessary navigation.
+3. Validation messages explain how to correct an input.",High,Usman Ahmed,E1,Review and release,In Progress,NFR-06
+NFR-06.1,NFR-06,Sub-task,Design and interface · NFR-06,All screens,1. Menus and labels are understandable.,High,Usman Ahmed,E1,Review and release,To Do,NFR-06
+NFR-06.2,NFR-06,Sub-task,Data and validation · NFR-06,Cross-cutting,1. Menus and labels are understandable.,High,Usman Ahmed,NFR-06.1,Review and release,To Do,NFR-06
+NFR-06.3,NFR-06,Sub-task,Integration and testing · NFR-06,"1. Menus and labels are understandable.
+2. Common tasks can be completed without unnecessary navigation.
+3. Validation messages explain how to correct an input.",1. Menus and labels are understandable.,High,Usman Ahmed,NFR-06.2,Review and release,To Do,NFR-06
+NFR-06.4,NFR-06,Sub-task,Document and demonstrate · NFR-06,All screens,1. Menus and labels are understandable.,High,Usman Ahmed,NFR-06.3,Review and release,To Do,NFR-06
+NFR-07,E9,Task,Data Integrity,"As a user, I want data integrity so that I can rely on the rental service. The system shall maintain consistent vehicle availability, booking details, payment records, and linked rental information.","1. Overlapping confirmed bookings are rejected.
+2. Required relationships are preserved.
+3. Invalid mandatory values are not saved.",High,Usman Ahmed,E1,Review and release,In Progress,NFR-07
+NFR-07.1,NFR-07,Sub-task,Design and interface · NFR-07,All screens,1. Overlapping confirmed bookings are rejected.,High,Usman Ahmed,E1,Review and release,To Do,NFR-07
+NFR-07.2,NFR-07,Sub-task,Data and validation · NFR-07,Cross-cutting,1. Overlapping confirmed bookings are rejected.,High,Usman Ahmed,NFR-07.1,Review and release,To Do,NFR-07
+NFR-07.3,NFR-07,Sub-task,Integration and testing · NFR-07,"1. Overlapping confirmed bookings are rejected.
+2. Required relationships are preserved.
+3. Invalid mandatory values are not saved.",1. Overlapping confirmed bookings are rejected.,High,Usman Ahmed,NFR-07.2,Review and release,To Do,NFR-07
+NFR-07.4,NFR-07,Sub-task,Document and demonstrate · NFR-07,All screens,1. Overlapping confirmed bookings are rejected.,High,Usman Ahmed,NFR-07.3,Review and release,To Do,NFR-07
+NFR-08,E9,Task,Availability,"As a user, I want availability so that I can rely on the rental service. The system shall remain accessible during the rental business’s regular operating hours, excluding scheduled maintenance periods.","1. The hosted application is monitored during agreed operating hours.
+2. Planned maintenance is scheduled and communicated.",High,Usman Ahmed,E1,Review and release,To Do,NFR-08
+NFR-08.1,NFR-08,Sub-task,Design and interface · NFR-08,All screens,1. The hosted application is monitored during agreed operating hours.,High,Usman Ahmed,E1,Review and release,To Do,NFR-08
+NFR-08.2,NFR-08,Sub-task,Data and validation · NFR-08,Cross-cutting,1. The hosted application is monitored during agreed operating hours.,High,Usman Ahmed,NFR-08.1,Review and release,To Do,NFR-08
+NFR-08.3,NFR-08,Sub-task,Integration and testing · NFR-08,"1. The hosted application is monitored during agreed operating hours.
+2. Planned maintenance is scheduled and communicated.",1. The hosted application is monitored during agreed operating hours.,High,Usman Ahmed,NFR-08.2,Review and release,To Do,NFR-08
+NFR-08.4,NFR-08,Sub-task,Document and demonstrate · NFR-08,All screens,1. The hosted application is monitored during agreed operating hours.,High,Usman Ahmed,NFR-08.3,Review and release,To Do,NFR-08
+NFR-09,E9,Task,Reliability,"As a user, I want reliability so that I can rely on the rental service. The system shall preserve successfully completed booking, rental, return, and payment records during normal operation.","1. Saved records remain retrievable.
+2. A successful save is confirmed to the user.
+3. Failed operations do not create misleading success messages.",High,Usman Ahmed,E1,Review and release,In Progress,NFR-09
+NFR-09.1,NFR-09,Sub-task,Design and interface · NFR-09,All screens,1. Saved records remain retrievable.,High,Usman Ahmed,E1,Review and release,To Do,NFR-09
+NFR-09.2,NFR-09,Sub-task,Data and validation · NFR-09,Cross-cutting,1. Saved records remain retrievable.,High,Usman Ahmed,NFR-09.1,Review and release,To Do,NFR-09
+NFR-09.3,NFR-09,Sub-task,Integration and testing · NFR-09,"1. Saved records remain retrievable.
+2. A successful save is confirmed to the user.
+3. Failed operations do not create misleading success messages.",1. Saved records remain retrievable.,High,Usman Ahmed,NFR-09.2,Review and release,To Do,NFR-09
+NFR-09.4,NFR-09,Sub-task,Document and demonstrate · NFR-09,All screens,1. Saved records remain retrievable.,High,Usman Ahmed,NFR-09.3,Review and release,To Do,NFR-09
+NFR-10,E9,Task,Backup and Recovery,"As a user, I want backup and recovery so that I can rely on the rental service. The system shall support regular database backups so that important business information can be restored when required.","1. Backups can be created at the configured interval.
+2. Backup files can be accessed by authorized technical staff.
+3. Restoration is tested according to the maintenance plan.",Medium,Usman Ahmed,E1,Review and release,To Do,NFR-10
+NFR-10.1,NFR-10,Sub-task,Design and interface · NFR-10,All screens,1. Backups can be created at the configured interval.,Medium,Usman Ahmed,E1,Review and release,To Do,NFR-10
+NFR-10.2,NFR-10,Sub-task,Data and validation · NFR-10,Cross-cutting,1. Backups can be created at the configured interval.,Medium,Usman Ahmed,NFR-10.1,Review and release,To Do,NFR-10
+NFR-10.3,NFR-10,Sub-task,Integration and testing · NFR-10,"1. Backups can be created at the configured interval.
+2. Backup files can be accessed by authorized technical staff.
+3. Restoration is tested according to the maintenance plan.",1. Backups can be created at the configured interval.,Medium,Usman Ahmed,NFR-10.2,Review and release,To Do,NFR-10
+NFR-10.4,NFR-10,Sub-task,Document and demonstrate · NFR-10,All screens,1. Backups can be created at the configured interval.,Medium,Usman Ahmed,NFR-10.3,Review and release,To Do,NFR-10
+NFR-11,E9,Task,Responsive Interface,"As a user, I want responsive interface so that I can rely on the rental service. The system interface shall adapt to supported desktop, tablet, and smartphone screen sizes.","1. Page content adjusts to the screen width.
+2. Text and buttons remain readable and usable.
+3. Tables remain accessible through responsive layout or scrolling.",Medium,Usman Ahmed,E1,Review and release,In Progress,NFR-11
+NFR-11.1,NFR-11,Sub-task,Design and interface · NFR-11,All screens,1. Page content adjusts to the screen width.,Medium,Usman Ahmed,E1,Review and release,To Do,NFR-11
+NFR-11.2,NFR-11,Sub-task,Data and validation · NFR-11,Cross-cutting,1. Page content adjusts to the screen width.,Medium,Usman Ahmed,NFR-11.1,Review and release,To Do,NFR-11
+NFR-11.3,NFR-11,Sub-task,Integration and testing · NFR-11,"1. Page content adjusts to the screen width.
+2. Text and buttons remain readable and usable.
+3. Tables remain accessible through responsive layout or scrolling.",1. Page content adjusts to the screen width.,Medium,Usman Ahmed,NFR-11.2,Review and release,To Do,NFR-11
+NFR-11.4,NFR-11,Sub-task,Document and demonstrate · NFR-11,All screens,1. Page content adjusts to the screen width.,Medium,Usman Ahmed,NFR-11.3,Review and release,To Do,NFR-11
+NFR-12,E9,Task,Maintainability,"As a user, I want maintainability so that I can rely on the rental service. The system shall be organized so that technical staff can identify and correct software and database errors.","1. Application modules have a clear structure.
+2. Errors can be reviewed through appropriate logs or messages.
+3. Changes can be tested without disrupting unrelated functions.",Medium,Usman Ahmed,E1,Review and release,In Progress,NFR-12
+NFR-12.1,NFR-12,Sub-task,Design and interface · NFR-12,All screens,1. Application modules have a clear structure.,Medium,Usman Ahmed,E1,Review and release,To Do,NFR-12
+NFR-12.2,NFR-12,Sub-task,Data and validation · NFR-12,Cross-cutting,1. Application modules have a clear structure.,Medium,Usman Ahmed,NFR-12.1,Review and release,To Do,NFR-12
+NFR-12.3,NFR-12,Sub-task,Integration and testing · NFR-12,"1. Application modules have a clear structure.
+2. Errors can be reviewed through appropriate logs or messages.
+3. Changes can be tested without disrupting unrelated functions.",1. Application modules have a clear structure.,Medium,Usman Ahmed,NFR-12.2,Review and release,To Do,NFR-12
+NFR-12.4,NFR-12,Sub-task,Document and demonstrate · NFR-12,All screens,1. Application modules have a clear structure.,Medium,Usman Ahmed,NFR-12.3,Review and release,To Do,NFR-12
+NFR-13,E9,Task,Reporting Accuracy,"As a user, I want reporting accuracy so that I can rely on the rental service. Monthly and yearly reports shall use recorded rental income and business expense data and display correct totals for the selected period.","1. Report totals match the underlying transaction records.
+2. The selected date range is visible.
+3. Profit/loss calculations apply the documented business rule.",High,Usman Ahmed,E1,Review and release,In Progress,NFR-13
+NFR-13.1,NFR-13,Sub-task,Design and interface · NFR-13,All screens,1. Report totals match the underlying transaction records.,High,Usman Ahmed,E1,Review and release,To Do,NFR-13
+NFR-13.2,NFR-13,Sub-task,Data and validation · NFR-13,Cross-cutting,1. Report totals match the underlying transaction records.,High,Usman Ahmed,NFR-13.1,Review and release,To Do,NFR-13
+NFR-13.3,NFR-13,Sub-task,Integration and testing · NFR-13,"1. Report totals match the underlying transaction records.
+2. The selected date range is visible.
+3. Profit/loss calculations apply the documented business rule.",1. Report totals match the underlying transaction records.,High,Usman Ahmed,NFR-13.2,Review and release,To Do,NFR-13
+NFR-13.4,NFR-13,Sub-task,Document and demonstrate · NFR-13,All screens,1. Report totals match the underlying transaction records.,High,Usman Ahmed,NFR-13.3,Review and release,To Do,NFR-13
+NFR-14,E9,Task,Error Handling,"As a user, I want error handling so that I can rely on the rental service. The system shall display understandable error messages when an operation fails or required information is invalid.","1. Messages identify the problem in clear language.
+2. Messages do not expose passwords or sensitive technical details.
+3. Users are informed when a save or payment operation is unsuccessful.",Medium,Usman Ahmed,E1,Review and release,In Progress,NFR-14
+NFR-14.1,NFR-14,Sub-task,Design and interface · NFR-14,All screens,1. Messages identify the problem in clear language.,Medium,Usman Ahmed,E1,Review and release,To Do,NFR-14
+NFR-14.2,NFR-14,Sub-task,Data and validation · NFR-14,Cross-cutting,1. Messages identify the problem in clear language.,Medium,Usman Ahmed,NFR-14.1,Review and release,To Do,NFR-14
+NFR-14.3,NFR-14,Sub-task,Integration and testing · NFR-14,"1. Messages identify the problem in clear language.
+2. Messages do not expose passwords or sensitive technical details.
+3. Users are informed when a save or payment operation is unsuccessful.",1. Messages identify the problem in clear language.,Medium,Usman Ahmed,NFR-14.2,Review and release,To Do,NFR-14
+NFR-14.4,NFR-14,Sub-task,Document and demonstrate · NFR-14,All screens,1. Messages identify the problem in clear language.,Medium,Usman Ahmed,NFR-14.3,Review and release,To Do,NFR-14
+NFR-15,E9,Task,Auditability,"As a user, I want auditability so that I can rely on the rental service. The system shall retain relevant dates and references for important booking, rental, payment, return, and maintenance activities.","1. Important records show creation or transaction dates.
+2. Updated records retain the information needed to review their history.
+3. Authorized users can retrieve relevant transaction references.",Medium,Usman Ahmed,E1,Review and release,In Progress,NFR-15
+NFR-15.1,NFR-15,Sub-task,Design and interface · NFR-15,All screens,1. Important records show creation or transaction dates.,Medium,Usman Ahmed,E1,Review and release,To Do,NFR-15
+NFR-15.2,NFR-15,Sub-task,Data and validation · NFR-15,Cross-cutting,1. Important records show creation or transaction dates.,Medium,Usman Ahmed,NFR-15.1,Review and release,To Do,NFR-15
+NFR-15.3,NFR-15,Sub-task,Integration and testing · NFR-15,"1. Important records show creation or transaction dates.
+2. Updated records retain the information needed to review their history.
+3. Authorized users can retrieve relevant transaction references.",1. Important records show creation or transaction dates.,Medium,Usman Ahmed,NFR-15.2,Review and release,To Do,NFR-15
+NFR-15.4,NFR-15,Sub-task,Document and demonstrate · NFR-15,All screens,1. Important records show creation or transaction dates.,Medium,Usman Ahmed,NFR-15.3,Review and release,To Do,NFR-15

@@ -1,0 +1,9 @@
+Rule ID,Business Rule
+BRL-01,A vehicle is available for a requested period only when it has no confirmed booking or active rental that overlaps that period and no maintenance or other unavailability restriction.
+BRL-02,A reservation shall not be confirmed unless the selected vehicle is available for the complete requested rental period.
+BRL-03,Two confirmed reservations for the same vehicle must not have overlapping rental periods. A booking change must be checked again before it is saved.
+BRL-04,The estimated rental fee shall be calculated using the selected vehicle’s specified rental rate and the billable duration of the rental. Any applicable deposit or approved additional charge shall be shown separately.
+BRL-05,A vehicle placed under maintenance or repair shall remain unavailable until an authorized user records that the maintenance restriction has been cleared and no other booking conflict exists.
+BRL-06,"A completed rental shall be associated with one customer, one assigned vehicle, a rental agreement, and the relevant payment and return records."
+BRL-07,The outstanding balance shall be calculated as the total agreed rental charges and approved additional charges minus payments successfully recorded against that rental.
+BRL-08,Profit/loss reports shall be calculated from recorded rental income and recorded business expenses for the selected reporting period. The report shall identify the period used for the calculation.

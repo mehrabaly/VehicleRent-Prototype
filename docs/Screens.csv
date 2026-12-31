@@ -1,0 +1,31 @@
+No.,Screen,Used by,User stories
+1,Find a vehicle,Everyone,"VF-05, RB-01"
+2,Request a vehicle,Everyone,"RB-01, RB-04"
+3,Create account,Everyone,CM-01
+4,Sign in,Everyone,UA-01
+5,My bookings,Customer,RB-06
+6,My booking,Customer,"RB-07, PE-02"
+7,Online payment,Customer,PE-03
+8,Payment receipt,Customer,PE-04
+9,Dashboard,Staff and owner,"DR-01, DR-06, RR-03, VM-05"
+10,Bookings,Staff and owner,"RB-05, RB-06"
+11,New booking,Staff and owner,"RB-02, RB-03, RB-04"
+12,Booking request,Staff and owner,"RB-05, RB-07"
+13,Rental agreement,Staff and owner,"RR-01, DR-05"
+14,Hand over vehicle,Staff and owner,RR-02
+15,Return vehicle,Staff and owner,"RR-04, RR-05, RR-06"
+16,Record a payment,Staff and owner,"PE-01, PE-02"
+17,Vehicles,Staff and owner,"VF-02, VF-04"
+18,Vehicle details,Staff and owner,"VF-04, VF-06, VM-04"
+19,Add vehicle,Owner,"VF-01, VF-03"
+20,Customers,Staff and owner,CM-02
+21,Customer history,Staff and owner,"CM-03, CM-04"
+22,Expenses,Staff and owner,"PE-05, PE-06"
+23,Maintenance,Staff and owner,VM-05
+24,Add maintenance,Staff and owner,"VM-01, VM-02, VM-03"
+25,Revenue and profit,Owner,"DR-02, DR-03, PE-07"
+26,Lists of records,Owner,"DR-04, DR-05"
+27,Staff accounts,Owner,"UA-02, UA-03, UA-04"
+28,Find a vehicle on phone,Everyone,NFR-11
+29,My booking on phone,Customer,NFR-11
+30,Dashboard on phone,Staff and owner,NFR-11
