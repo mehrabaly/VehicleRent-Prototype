@@ -1,0 +1,21 @@
+name: Import VehicleRent-Prototype
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and extract reviewed sources
+        run: |
+          echo '3ecd2fe5755bc44f019293479229287126ca32ca7997814b870498fcf197ba7c  VehicleRent-Prototype.zip' | sha256sum --check
+          unzip -q VehicleRent-Prototype.zip
+          git rm VehicleRent-Prototype.zip
+          git add -A
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import VehicleRent-Prototype source, tests and documentation'
+          git push origin HEAD:main
